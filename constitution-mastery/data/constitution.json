@@ -1,0 +1,4098 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2027-01-02",
+  "articleGroups": [
+    {
+      "id": "1",
+      "title": "প্রজাতন্ত্র",
+      "span": "১–৭খ",
+      "mnemonic": "দেশ → সীমানা → ধর্ম → ভাষা → প্রতীক → রাজধানী → নাগরিক → সংবিধান"
+    },
+    {
+      "id": "2",
+      "title": "রাষ্ট্র পরিচালনার মূলনীতি",
+      "span": "৮–২৫",
+      "mnemonic": "জা–স–গ–ধ; মালিকানা → শ্রমিক → প্রয়োজন → গ্রাম → শিক্ষা → স্বাস্থ্য"
+    },
+    {
+      "id": "3",
+      "title": "মৌলিক অধিকার",
+      "span": "২৬–৪৭ক",
+      "mnemonic": "সমতা ২৭–২৯; সুরক্ষা ৩১–৩৫; স্বাধীনতা ৩৬–৪৩; প্রতিকার ৪৪"
+    },
+    {
+      "id": "4",
+      "title": "নির্বাহী বিভাগ",
+      "span": "৪৮–৬৪",
+      "mnemonic": "রাষ্ট্রপতি ৪৮–৫৪; মন্ত্রিসভা ৫৫–৫৮; স্থানীয় সরকার ৫৯–৬০; প্রতিরক্ষা ৬১–৬৩"
+    },
+    {
+      "id": "5",
+      "title": "আইনসভা",
+      "span": "৬৫–৯৩",
+      "mnemonic": "সদস্য ৬৫–৭১ → পরিচালনা ৭২–৭৯ → বিল-অর্থ ৮০–৯২ → অধ্যাদেশ ৯৩"
+    },
+    {
+      "id": "6",
+      "title": "বিচার বিভাগ",
+      "span": "৯৪–১১৭",
+      "mnemonic": "গঠন ৯৪–১০০ → এখতিয়ার ১০১–১০৮ → তত্ত্বাবধান ১০৯–১১৩ → অধস্তন ১১৪–১১৭"
+    },
+    {
+      "id": "7",
+      "title": "নির্বাচন",
+      "span": "১১৮–১২৬",
+      "mnemonic": "কমিশন → দায়িত্ব → কর্মচারী → তালিকা → ভোটার → সময় → আইন → সহায়তা"
+    },
+    {
+      "id": "8",
+      "title": "মহাহিসাব নিরীক্ষক ও নিয়ন্ত্রক",
+      "span": "১২৭–১৩২",
+      "mnemonic": "নিয়োগ → কাজ → মেয়াদ → অস্থায়ী → হিসাব → প্রতিবেদন"
+    },
+    {
+      "id": "9",
+      "title": "প্রজাতন্ত্রের কর্মবিভাগ ও কর্ম কমিশন",
+      "span": "১৩৩–১৪১",
+      "mnemonic": "চাকরি ১৩৩–১৩৬; PSC ১৩৭–১৪১"
+    },
+    {
+      "id": "10",
+      "title": "জরুরি বিধান",
+      "span": "১৪১ক–১৪১গ",
+      "mnemonic": "ঘোষণা → অধিকার সীমা → আদালতে অধিকার বলবৎ স্থগিত"
+    },
+    {
+      "id": "11",
+      "title": "সংবিধান সংশোধন",
+      "span": "১৪২",
+      "mnemonic": "মোট সদস্যের ২/৩, সাধারণ সম্মতি ৭ দিন; বিশেষ গণভোট"
+    },
+    {
+      "id": "12",
+      "title": "বিবিধ",
+      "span": "১৪৩–১৫৩",
+      "mnemonic": "সম্পত্তি → চুক্তি → মামলা → পারিশ্রমিক → শপথ → আইন → ইতিহাস → ব্যাখ্যা → প্রবর্তন"
+    }
+  ],
+  "articles": [
+    {
+      "id": "1",
+      "number": "১",
+      "group": "1",
+      "title": "প্রজাতন্ত্র",
+      "summary": "বাংলাদেশ স্বাধীন, সার্বভৌম, একক প্রজাতন্ত্র।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "2",
+      "number": "২",
+      "group": "1",
+      "title": "রাষ্ট্রীয় সীমানা",
+      "summary": "বাংলাদেশের ভূখণ্ড; তৃতীয় সংশোধনীর সঙ্গে সম্পর্ক।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "2A",
+      "number": "২ক",
+      "group": "1",
+      "title": "রাষ্ট্রধর্ম",
+      "summary": "ইসলাম রাষ্ট্রধর্ম; অন্যান্য ধর্ম পালনে সমমর্যাদা ও সমঅধিকার নিশ্চিত করার বিধান। অষ্টম সংশোধনী।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "3",
+      "number": "৩",
+      "group": "1",
+      "title": "রাষ্ট্রভাষা",
+      "summary": "বাংলা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "4",
+      "number": "৪",
+      "group": "1",
+      "title": "জাতীয় সংগীত, পতাকা ও প্রতীক",
+      "summary": "আমার সোনার বাংলা গানের প্রথম দশ চরণ; জাতীয় পতাকা ও প্রতীক।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "4A",
+      "number": "৪ক",
+      "group": "1",
+      "title": "প্রতিকৃতি",
+      "summary": "প্রতিকৃতি প্রদর্শন-সংক্রান্ত সাংবিধানিক বিধান; সংশোধনী ও সর্বশেষ সরকারি পাঠ মিলিয়ে পড়তে হবে।",
+      "status": "verify",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "5",
+      "number": "৫",
+      "group": "1",
+      "title": "রাজধানী",
+      "summary": "ঢাকা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "6",
+      "number": "৬",
+      "group": "1",
+      "title": "নাগরিকত্ব",
+      "summary": "নাগরিকত্ব আইন দ্বারা নির্ধারিত; জাতি ও নাগরিক পরিচয়-সংক্রান্ত বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "7",
+      "number": "৭",
+      "group": "1",
+      "title": "সংবিধানের প্রাধান্য",
+      "summary": "জনগণ সকল ক্ষমতার মালিক; সংবিধান সর্বোচ্চ আইন; অসামঞ্জস্যপূর্ণ আইন অসামঞ্জস্যের পরিমাণে বাতিল।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "7A",
+      "number": "৭ক",
+      "group": "1",
+      "title": "সংবিধান বাতিল বা স্থগিতকরণ-সংক্রান্ত অপরাধ",
+      "summary": "পঞ্চদশ সংশোধনীতে সংযোজিত; ২০২৪-এর রায়, ২০২৬-এ বহাল থাকা সিদ্ধান্ত অনুযায়ী অসাংবিধানিক ঘোষিত।",
+      "status": "judgment",
+      "source": "official",
+      "sources": [
+        "source-5",
+        "source-7"
+      ]
+    },
+    {
+      "id": "7B",
+      "number": "৭খ",
+      "group": "1",
+      "title": "মৌলিক বিধান সংশোধনে সীমাবদ্ধতা",
+      "summary": "পঞ্চদশ সংশোধনীতে সংযোজিত; অসাংবিধানিক ঘোষিত। তবে বিচারিক মৌলিক কাঠামো তত্ত্ব আলাদা।",
+      "status": "judgment",
+      "source": "official",
+      "sources": [
+        "source-5",
+        "source-7"
+      ]
+    },
+    {
+      "id": "8",
+      "number": "৮",
+      "group": "2",
+      "title": "মূলনীতি",
+      "summary": "জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র ও ধর্মনিরপেক্ষতা; রাষ্ট্র পরিচালনার ভিত্তি, সরাসরি আদালতে বলবৎযোগ্য নয়।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "9",
+      "number": "৯",
+      "group": "2",
+      "title": "জাতীয়তাবাদ",
+      "summary": "ভাষা ও সংস্কৃতির ঐক্য এবং স্বাধীনতা সংগ্রামের ভিত্তিতে বাঙালি জাতীয়তাবাদ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "10",
+      "number": "১০",
+      "group": "2",
+      "title": "সমাজতন্ত্র ও শোষণমুক্তি",
+      "summary": "ন্যায়ভিত্তিক ও শোষণমুক্ত সমাজ প্রতিষ্ঠা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "11",
+      "number": "১১",
+      "group": "2",
+      "title": "গণতন্ত্র ও মানবাধিকার",
+      "summary": "মানব মর্যাদা, মৌলিক অধিকার ও নির্বাচিত প্রতিনিধিদের মাধ্যমে অংশগ্রহণ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "12",
+      "number": "১২",
+      "group": "2",
+      "title": "ধর্মনিরপেক্ষতা",
+      "summary": "সাম্প্রদায়িকতা, ধর্মের রাজনৈতিক অপব্যবহার ও ধর্মীয় বৈষম্য দূরীকরণ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "13",
+      "number": "১৩",
+      "group": "2",
+      "title": "মালিকানার নীতি",
+      "summary": "রাষ্ট্রীয়, সমবায়ী ও ব্যক্তিগত মালিকানা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "14",
+      "number": "১৪",
+      "group": "2",
+      "title": "কৃষক ও শ্রমিকের মুক্তি",
+      "summary": "শোষণ থেকে কৃষক, শ্রমিক ও অনগ্রসর অংশের মুক্তি।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "15",
+      "number": "১৫",
+      "group": "2",
+      "title": "মৌলিক প্রয়োজন",
+      "summary": "অন্ন, বস্ত্র, আশ্রয়, শিক্ষা, চিকিৎসা; কর্ম, বিশ্রাম, সামাজিক নিরাপত্তা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "16",
+      "number": "১৬",
+      "group": "2",
+      "title": "গ্রামীণ উন্নয়ন",
+      "summary": "কৃষি, বিদ্যুৎ, শিক্ষা, যোগাযোগ ও জনস্বাস্থ্যের উন্নয়ন; গ্রাম-শহরের বৈষম্য হ্রাস।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "17",
+      "number": "১৭",
+      "group": "2",
+      "title": "অবৈতনিক ও বাধ্যতামূলক শিক্ষা",
+      "summary": "একই পদ্ধতির গণমুখী শিক্ষা ও নিরক্ষরতা দূরীকরণ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "18",
+      "number": "১৮",
+      "group": "2",
+      "title": "জনস্বাস্থ্য ও নৈতিকতা",
+      "summary": "পুষ্টি ও জনস্বাস্থ্য উন্নয়ন; ক্ষতিকর মাদক, জুয়া ও পতিতাবৃত্তি প্রতিরোধ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "18A",
+      "number": "১৮ক",
+      "group": "2",
+      "title": "পরিবেশ ও জীববৈচিত্র্য",
+      "summary": "পরিবেশ, প্রাকৃতিক সম্পদ, জলাভূমি, বন ও বন্যপ্রাণী সংরক্ষণ; পঞ্চদশ সংশোধনী।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "19",
+      "number": "১৯",
+      "group": "2",
+      "title": "সুযোগের সমতা",
+      "summary": "সামাজিক-অর্থনৈতিক বৈষম্য দূর, সুযোগের সমতা ও নারীর অংশগ্রহণ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "20",
+      "number": "২০",
+      "group": "2",
+      "title": "কর্ম অধিকার ও কর্তব্য",
+      "summary": "কর্ম সক্ষম নাগরিকের অধিকার, কর্তব্য ও মর্যাদা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "21",
+      "number": "২১",
+      "group": "2",
+      "title": "নাগরিক ও সরকারি কর্মচারীর কর্তব্য",
+      "summary": "সংবিধান ও আইন মানা, জনসম্পদ রক্ষা; সরকারি কর্মচারীর জনগণের সেবা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "22",
+      "number": "২২",
+      "group": "2",
+      "title": "বিচার বিভাগ পৃথকীকরণ",
+      "summary": "নির্বাহী বিভাগ থেকে বিচার বিভাগ পৃথক করা; মাসদার হোসেন মামলা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "23",
+      "number": "২৩",
+      "group": "2",
+      "title": "জাতীয় সংস্কৃতি",
+      "summary": "জাতীয় ভাষা, সাহিত্য, শিল্প ও সংস্কৃতি সংরক্ষণ ও উন্নয়ন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "23A",
+      "number": "২৩ক",
+      "group": "2",
+      "title": "ক্ষুদ্র জাতিসত্তার সংস্কৃতি",
+      "summary": "উপজাতি, ক্ষুদ্র জাতিসত্তা, নৃগোষ্ঠী ও সম্প্রদায়ের সংস্কৃতি রক্ষা; পঞ্চদশ সংশোধনী।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "24",
+      "number": "২৪",
+      "group": "2",
+      "title": "জাতীয় স্মৃতিনিদর্শন",
+      "summary": "ঐতিহাসিক ও শিল্পমূল্যসম্পন্ন নিদর্শন রক্ষা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "25",
+      "number": "২৫",
+      "group": "2",
+      "title": "আন্তর্জাতিক শান্তি",
+      "summary": "সার্বভৌমত্ব, শান্তিপূর্ণ বিরোধ নিষ্পত্তি, আন্তর্জাতিক আইন ও জাতিসংঘ সনদের নীতি।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "26",
+      "number": "২৬",
+      "group": "3",
+      "title": "অসামঞ্জস্যপূর্ণ আইন",
+      "summary": "মৌলিক অধিকারের সঙ্গে অসামঞ্জস্যপূর্ণ আইন অসামঞ্জস্যের পরিমাণে বাতিল; সংশোধনীর জন্য পৃথক বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "27",
+      "number": "২৭",
+      "group": "3",
+      "title": "আইনের দৃষ্টিতে সমতা",
+      "summary": "সব নাগরিক আইনের দৃষ্টিতে সমান ও আইনের সমান আশ্রয়ের অধিকারী।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "28",
+      "number": "২৮",
+      "group": "3",
+      "title": "বৈষম্য নিষিদ্ধ",
+      "summary": "ধর্ম, গোষ্ঠী, বর্ণ, নারী-পুরুষভেদ বা জন্মস্থানের কারণে বৈষম্য নয়; বিশেষ সুরক্ষা বিধান সম্ভব।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "29",
+      "number": "২৯",
+      "group": "3",
+      "title": "সরকারি নিয়োগে সমতা",
+      "summary": "প্রজাতন্ত্রের কর্মে নিয়োগে সমান সুযোগ; নির্ধারিত ব্যতিক্রম আছে।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "30",
+      "number": "৩০",
+      "group": "3",
+      "title": "বিদেশি উপাধি",
+      "summary": "রাষ্ট্রপতির পূর্বানুমতি ছাড়া বিদেশি রাষ্ট্রের উপাধি, সম্মাননা ইত্যাদি গ্রহণ নয়।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "31",
+      "number": "৩১",
+      "group": "3",
+      "title": "আইনের আশ্রয়",
+      "summary": "নাগরিক ও বাংলাদেশে অবস্থানরত অন্য ব্যক্তির আইনানুগ সুরক্ষা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "32",
+      "number": "৩২",
+      "group": "3",
+      "title": "জীবন ও ব্যক্তিস্বাধীনতা",
+      "summary": "আইন অনুযায়ী ছাড়া জীবন বা ব্যক্তিস্বাধীনতা থেকে বঞ্চিত করা যাবে না।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "33",
+      "number": "৩৩",
+      "group": "3",
+      "title": "গ্রেফতার ও আটক",
+      "summary": "গ্রেফতারের কারণ, আইনজীবী, ২৪ ঘণ্টার মধ্যে ম্যাজিস্ট্রেট (যাত্রার সময় বাদ); নিবর্তনমূলক আটক ও সীমিত ব্যতিক্রম।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "34",
+      "number": "৩৪",
+      "group": "3",
+      "title": "জবরদস্তি শ্রম নিষিদ্ধ",
+      "summary": "বলপূর্বক শ্রম নিষিদ্ধ; দণ্ড বা আইনানুগ জনসেবার নির্দিষ্ট ব্যতিক্রম।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "35",
+      "number": "৩৫",
+      "group": "3",
+      "title": "বিচার ও দণ্ডের সুরক্ষা",
+      "summary": "ভূতাপেক্ষ অপরাধ/বর্ধিত দণ্ড নয়; একই অপরাধে দ্বৈত বিচার-দণ্ড নয়; স্বাধীন আদালত, আত্মদোষ স্বীকারে বাধ্য না করা, নির্যাতন নিষিদ্ধ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "36",
+      "number": "৩৬",
+      "group": "3",
+      "title": "চলাফেরার স্বাধীনতা",
+      "summary": "দেশে চলাচল, বসবাস, দেশ ত্যাগ ও প্রত্যাবর্তন; আইনসম্মত সীমাবদ্ধতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "37",
+      "number": "৩৭",
+      "group": "3",
+      "title": "সমাবেশের স্বাধীনতা",
+      "summary": "শান্তিপূর্ণ ও নিরস্ত্র সমাবেশ; আইনসম্মত সীমাবদ্ধতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "38",
+      "number": "৩৮",
+      "group": "3",
+      "title": "সংগঠনের স্বাধীনতা",
+      "summary": "সমিতি বা সংগঠন গঠন; সংবিধান ও আইনসম্মত সীমা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "39",
+      "number": "৩৯",
+      "group": "3",
+      "title": "চিন্তা, বিবেক ও বাকস্বাধীনতা",
+      "summary": "চিন্তা ও বিবেকের স্বাধীনতা; বাক ও সংবাদপত্রের স্বাধীনতা নির্ধারিত সীমার অধীন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "40",
+      "number": "৪০",
+      "group": "3",
+      "title": "পেশা বা বৃত্তি",
+      "summary": "আইনসম্মত পেশা, ব্যবসা বা বৃত্তি বেছে নেওয়া।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "41",
+      "number": "৪১",
+      "group": "3",
+      "title": "ধর্মীয় স্বাধীনতা",
+      "summary": "ধর্ম পালন, প্রচার ও ধর্মীয় প্রতিষ্ঠান পরিচালনা; নির্দিষ্ট সুরক্ষা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "42",
+      "number": "৪২",
+      "group": "3",
+      "title": "সম্পত্তির অধিকার",
+      "summary": "আইন অনুযায়ী সম্পত্তি অর্জন, ধারণ, হস্তান্তর ও বাধ্যতামূলক অধিগ্রহণের বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "43",
+      "number": "৪৩",
+      "group": "3",
+      "title": "গৃহ ও যোগাযোগের গোপনীয়তা",
+      "summary": "গৃহে প্রবেশ-তল্লাশি-আটক এবং পত্রালাপ/যোগাযোগের গোপনীয়তার সুরক্ষা; যুক্তিসঙ্গত সীমা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "44",
+      "number": "৪৪",
+      "group": "3",
+      "title": "মৌলিক অধিকার বলবৎ",
+      "summary": "১০২(১) অনুসারে হাইকোর্টে যাওয়ার অধিকার। ৪৪(২)-এর ২০১১ সংশোধিত বিধান নিয়ে আদালতের রায় ও প্রতিবেদন মিলিয়ে পড়ুন।",
+      "status": "verify",
+      "source": "official",
+      "sources": [
+        "source-5",
+        "source-7"
+      ]
+    },
+    {
+      "id": "45",
+      "number": "৪৫",
+      "group": "3",
+      "title": "শৃঙ্খলা বাহিনীর ক্ষেত্রে পরিবর্তন",
+      "summary": "শৃঙ্খলা বাহিনীর সদস্যদের ক্ষেত্রে নির্দিষ্ট বিধান প্রয়োগে ব্যতিক্রম।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "46",
+      "number": "৪৬",
+      "group": "3",
+      "title": "দায়মুক্তি বিধানের ক্ষমতা",
+      "summary": "আইন দ্বারা নির্দিষ্ট কার্যক্রমের দায়মুক্তির বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "47",
+      "number": "৪৭",
+      "group": "3",
+      "title": "নির্দিষ্ট আইনের সুরক্ষা",
+      "summary": "নির্দিষ্ট আইন ও আন্তর্জাতিক অপরাধের বিচারসংক্রান্ত সুরক্ষা; প্রথম তফসিল; প্রথম সংশোধনীতে ৪৭(৩)।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "47A",
+      "number": "৪৭ক",
+      "group": "3",
+      "title": "নির্দিষ্ট অধিকারের অপ্রযোজ্যতা",
+      "summary": "৪৭(৩)-এর আওতাভুক্ত ব্যক্তির ক্ষেত্রে নির্দিষ্ট অধিকারের সীমাবদ্ধতা; প্রথম সংশোধনী।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "48",
+      "number": "৪৮",
+      "group": "4",
+      "title": "রাষ্ট্রপতি",
+      "summary": "সংসদ সদস্যদের ভোটে নির্বাচিত; ন্যূনতম বয়স ৩৫; সাধারণত প্রধানমন্ত্রীর পরামর্শে কাজ, নির্দিষ্ট দুই নিয়োগে ব্যতিক্রম।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "49",
+      "number": "৪৯",
+      "group": "4",
+      "title": "ক্ষমা প্রদর্শন",
+      "summary": "রাষ্ট্রপতি দণ্ড ক্ষমা, স্থগিত, হ্রাস বা পরিবর্তন করতে পারেন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "50",
+      "number": "৫০",
+      "group": "4",
+      "title": "রাষ্ট্রপতির মেয়াদ",
+      "summary": "পাঁচ বছর; সর্বোচ্চ দুই মেয়াদ, পরপর হোক বা না হোক।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "51",
+      "number": "৫১",
+      "group": "4",
+      "title": "রাষ্ট্রপতির দায়মুক্তি",
+      "summary": "পদে থাকাকালে নির্দিষ্ট বিচারিক দায়মুক্তি; সাংবিধানিক ব্যতিক্রম।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "52",
+      "number": "৫২",
+      "group": "4",
+      "title": "রাষ্ট্রপতির অভিশংসন",
+      "summary": "সংবিধান লঙ্ঘন বা গুরুতর অসদাচরণ; অন্তত ১/৩ সদস্যের নোটিশ, ২/৩ সদস্যের ভোট।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "53",
+      "number": "৫৩",
+      "group": "4",
+      "title": "অসামর্থ্যজনিত অপসারণ",
+      "summary": "শারীরিক বা মানসিক অসামর্থ্যের কারণে সাংবিধানিক পদ্ধতিতে অপসারণ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "54",
+      "number": "৫৪",
+      "group": "4",
+      "title": "স্পিকারের ভারপ্রাপ্ত রাষ্ট্রপতি হওয়া",
+      "summary": "পদ শূন্য বা রাষ্ট্রপতির অনুপস্থিতি/অসামর্থ্যে স্পিকার ভারপ্রাপ্ত।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "55",
+      "number": "৫৫",
+      "group": "4",
+      "title": "মন্ত্রিসভা",
+      "summary": "প্রধানমন্ত্রীর নেতৃত্বে মন্ত্রিসভা; নির্বাহী ক্ষমতা প্রধানমন্ত্রীর কর্তৃত্বে; সংসদের কাছে যৌথ দায়বদ্ধতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "56",
+      "number": "৫৬",
+      "group": "4",
+      "title": "মন্ত্রী নিয়োগ",
+      "summary": "রাষ্ট্রপতি সংখ্যাগরিষ্ঠতার আস্থাভাজন সদস্যকে প্রধানমন্ত্রী নিয়োগ করেন; মন্ত্রীদের কমপক্ষে ৯/১০ সংসদ সদস্য।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "57",
+      "number": "৫৭",
+      "group": "4",
+      "title": "প্রধানমন্ত্রীর মেয়াদ",
+      "summary": "পদত্যাগ, সংসদ সদস্যপদ হারানো ও আস্থা হারানোর বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "58",
+      "number": "৫৮",
+      "group": "4",
+      "title": "অন্যান্য মন্ত্রীর মেয়াদ",
+      "summary": "পদত্যাগ, পদ হারানো, অপসারণ বা প্রধানমন্ত্রী পদের অবসানের সঙ্গে সম্পর্ক।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "58A",
+      "number": "৫৮ক",
+      "group": "4",
+      "title": "তত্ত্বাবধায়ক অধ্যায়ের প্রযোজ্যতা",
+      "summary": "ত্রয়োদশ সংশোধনীর অধ্যায় II-ক; ২০১১-তে বিলুপ্ত; পরবর্তী আদালতের রায় অনুসারে পুনর্বহাল।",
+      "status": "revived",
+      "source": "official",
+      "sources": [
+        "source-4",
+        "source-5",
+        "source-7"
+      ]
+    },
+    {
+      "id": "58B",
+      "number": "৫৮খ",
+      "group": "4",
+      "title": "নির্দলীয় তত্ত্বাবধায়ক সরকার",
+      "summary": "সংসদ বিলুপ্তি ও নতুন প্রধানমন্ত্রী দায়িত্ব গ্রহণের মধ্যবর্তী সাংবিধানিক ব্যবস্থা।",
+      "status": "revived",
+      "source": "official",
+      "sources": [
+        "source-4",
+        "source-5",
+        "source-7"
+      ]
+    },
+    {
+      "id": "58C",
+      "number": "৫৮গ",
+      "group": "4",
+      "title": "তত্ত্বাবধায়ক সরকারের গঠন",
+      "summary": "প্রধান উপদেষ্টা ও সর্বোচ্চ ১০ উপদেষ্টা; নিয়োগের ক্রম ও যোগ্যতা; সংসদ বিলুপ্তির পর ১৫ দিনের বিধান।",
+      "status": "revived",
+      "source": "official",
+      "sources": [
+        "source-4",
+        "source-5",
+        "source-7"
+      ]
+    },
+    {
+      "id": "58D",
+      "number": "৫৮ঘ",
+      "group": "4",
+      "title": "তত্ত্বাবধায়ক সরকারের কার্যাবলি",
+      "summary": "দৈনন্দিন কার্যক্রম ও নির্বাচন কমিশনকে সহায়তা; নীতিগত সিদ্ধান্তের সীমা।",
+      "status": "revived",
+      "source": "official",
+      "sources": [
+        "source-4",
+        "source-5",
+        "source-7"
+      ]
+    },
+    {
+      "id": "58E",
+      "number": "৫৮ঙ",
+      "group": "4",
+      "title": "নির্দিষ্ট বিধানের অকার্যকারিতা",
+      "summary": "তত্ত্বাবধায়ক সরকারের সময়ে কিছু নির্বাহী বিধানের বিশেষ প্রযোজ্যতা।",
+      "status": "revived",
+      "source": "official",
+      "sources": [
+        "source-4",
+        "source-5",
+        "source-7"
+      ]
+    },
+    {
+      "id": "59",
+      "number": "৫৯",
+      "group": "4",
+      "title": "স্থানীয় শাসন",
+      "summary": "নির্বাচিত প্রতিনিধিদের মাধ্যমে প্রশাসনিক এককের স্থানীয় সরকার।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "60",
+      "number": "৬০",
+      "group": "4",
+      "title": "স্থানীয় শাসনের ক্ষমতা",
+      "summary": "কর আরোপ, বাজেট প্রস্তুত ও তহবিল রক্ষার জন্য আইন দ্বারা ক্ষমতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "61",
+      "number": "৬১",
+      "group": "4",
+      "title": "প্রতিরক্ষা বাহিনীর সর্বাধিনায়কতা",
+      "summary": "রাষ্ট্রপতির ওপর ন্যস্ত।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "62",
+      "number": "৬২",
+      "group": "4",
+      "title": "প্রতিরক্ষা কর্মবিভাগ",
+      "summary": "বাহিনী গঠন, রক্ষণাবেক্ষণ, কমিশন ও শৃঙ্খলা বিষয়ে আইন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "63",
+      "number": "৬৩",
+      "group": "4",
+      "title": "যুদ্ধ",
+      "summary": "সংসদের সম্মতি ছাড়া যুদ্ধ ঘোষণা বা অংশগ্রহণ নয়।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "64",
+      "number": "৬৪",
+      "group": "4",
+      "title": "অ্যাটর্নি জেনারেল",
+      "summary": "রাষ্ট্রপতির নিয়োগ; সুপ্রিম কোর্টের বিচারক হওয়ার যোগ্যতা; সরকারের আইনগত দায়িত্ব।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "65",
+      "number": "৬৫",
+      "group": "5",
+      "title": "সংসদ প্রতিষ্ঠা ও গঠন",
+      "summary": "৩০০ সাধারণ ও ৫০ সংরক্ষিত নারী আসন; আইন প্রণয়ন ক্ষমতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "66",
+      "number": "৬৬",
+      "group": "5",
+      "title": "সদস্য হওয়ার যোগ্যতা",
+      "summary": "নাগরিকত্ব, ২৫ বছর বয়স; দণ্ড, দেউলিয়াত্ব, লাভজনক পদ ইত্যাদি অযোগ্যতার বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "67",
+      "number": "৬৭",
+      "group": "5",
+      "title": "আসন শূন্য",
+      "summary": "শপথ না নেওয়া, অনুপস্থিতি, সংসদ বিলুপ্তি, অযোগ্যতা, পদত্যাগ ও ৭০-এর বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "68",
+      "number": "৬৮",
+      "group": "5",
+      "title": "সংসদ সদস্যের পারিশ্রমিক",
+      "summary": "আইন দ্বারা নির্ধারিত।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "69",
+      "number": "৬৯",
+      "group": "5",
+      "title": "শপথের আগে বসা বা ভোটের দণ্ড",
+      "summary": "নিষিদ্ধ অবস্থায় বসা বা ভোটদানের জন্য নির্দিষ্ট আর্থিক দণ্ড।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "70",
+      "number": "৭০",
+      "group": "5",
+      "title": "দলত্যাগ বা দলের বিপক্ষে ভোট",
+      "summary": "দলীয় মনোনয়নে নির্বাচিত সদস্য দলত্যাগ বা বিপক্ষে ভোট দিলে আসন শূন্য।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "71",
+      "number": "৭১",
+      "group": "5",
+      "title": "দ্বৈত সদস্যপদ",
+      "summary": "একাধিক আসনের সদস্যপদ রাখা যাবে না; নির্ধারিত সময়ের মধ্যে একটি বেছে নেওয়া।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "72",
+      "number": "৭২",
+      "group": "5",
+      "title": "সংসদের অধিবেশন ও মেয়াদ",
+      "summary": "রাষ্ট্রপতি আহ্বান, স্থগিত ও বিলুপ্ত করেন; সাধারণ মেয়াদ পাঁচ বছর; অধিবেশনের বিরতি সাধারণত সর্বোচ্চ ৬০ দিন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "73",
+      "number": "৭৩",
+      "group": "5",
+      "title": "রাষ্ট্রপতির ভাষণ ও বাণী",
+      "summary": "সাধারণ নির্বাচনের পর প্রথম অধিবেশন এবং প্রতি বছরের প্রথম অধিবেশনে ভাষণ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "73A",
+      "number": "৭৩ক",
+      "group": "5",
+      "title": "সংসদে মন্ত্রীদের অধিকার",
+      "summary": "সংসদে উপস্থিতি, বক্তব্য ও অংশগ্রহণ; সদস্য না হলে ভোট নয়।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "74",
+      "number": "৭৪",
+      "group": "5",
+      "title": "স্পিকার ও ডেপুটি স্পিকার",
+      "summary": "সংসদে নির্বাচন, কার্যকাল ও পদ শূন্য হওয়ার বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "75",
+      "number": "৭৫",
+      "group": "5",
+      "title": "কার্যপ্রণালি ও কোরাম",
+      "summary": "৬০ সদস্যের কোরাম; সাধারণ সিদ্ধান্ত উপস্থিত ও ভোটদানকারীর সংখ্যাগরিষ্ঠতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "76",
+      "number": "৭৬",
+      "group": "5",
+      "title": "সংসদীয় কমিটি",
+      "summary": "স্থায়ী কমিটি, তদন্ত, আইন ও প্রশাসনিক কার্যক্রম পর্যালোচনা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "77",
+      "number": "৭৭",
+      "group": "5",
+      "title": "ন্যায়পাল",
+      "summary": "আইন করে ন্যায়পাল প্রতিষ্ঠার ব্যবস্থা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "78",
+      "number": "৭৮",
+      "group": "5",
+      "title": "সংসদের বিশেষ অধিকার",
+      "summary": "কার্যপ্রণালি ও নির্দিষ্ট সংসদীয় বক্তব্য/ভোটের সুরক্ষা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "79",
+      "number": "৭৯",
+      "group": "5",
+      "title": "সংসদ সচিবালয়",
+      "summary": "স্বতন্ত্র সচিবালয়।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "80",
+      "number": "৮০",
+      "group": "5",
+      "title": "আইন প্রণয়ন পদ্ধতি",
+      "summary": "বিল, রাষ্ট্রপতির সম্মতি; সাধারণত ১৫ দিন, পুনরায় পাসে ৭ দিন; অর্থবিল ফেরত নয়।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "81",
+      "number": "৮১",
+      "group": "5",
+      "title": "অর্থবিল",
+      "summary": "কর, সরকারি ঋণ, তহবিল, দায়যুক্ত ব্যয় প্রভৃতি নির্দিষ্ট আর্থিক বিষয়; স্পিকারের প্রত্যয়ন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "82",
+      "number": "৮২",
+      "group": "5",
+      "title": "আর্থিক ব্যবস্থার সুপারিশ",
+      "summary": "নির্দিষ্ট আর্থিক বিল ও সংশোধনীতে রাষ্ট্রপতির সুপারিশ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "83",
+      "number": "৮৩",
+      "group": "5",
+      "title": "কর আরোপ",
+      "summary": "সংসদের আইন ছাড়া কর আরোপ বা সংগ্রহ নয়।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "84",
+      "number": "৮৪",
+      "group": "5",
+      "title": "সংযুক্ত তহবিল ও সরকারি হিসাব",
+      "summary": "সরকারি রাজস্ব, ঋণ ও অন্যান্য অর্থের সাংবিধানিক হিসাব।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "85",
+      "number": "৮৫",
+      "group": "5",
+      "title": "সরকারি অর্থের নিয়ন্ত্রণ",
+      "summary": "সরকারি অর্থের জমা, রক্ষণ ও উত্তোলন আইন দ্বারা নিয়ন্ত্রিত।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "86",
+      "number": "৮৬",
+      "group": "5",
+      "title": "সরকারি হিসাবে প্রদেয় অর্থ",
+      "summary": "সরকারি কর্মকর্তা/আদালত কর্তৃক প্রাপ্ত নির্দিষ্ট অর্থ সরকারি হিসাবে জমা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "87",
+      "number": "৮৭",
+      "group": "5",
+      "title": "বার্ষিক আর্থিক বিবৃতি",
+      "summary": "প্রত্যেক অর্থবছরের সম্ভাব্য আয়-ব্যয়ের বিবৃতি।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "88",
+      "number": "৮৮",
+      "group": "5",
+      "title": "সংযুক্ত তহবিলে দায়যুক্ত ব্যয়",
+      "summary": "নির্দিষ্ট সাংবিধানিক ব্যয়, বেতন, ঋণ ও অন্যান্য দায়।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "89",
+      "number": "৮৯",
+      "group": "5",
+      "title": "বাজেট পদ্ধতি",
+      "summary": "দায়যুক্ত ব্যয় আলোচনা করা যায় কিন্তু ভোটে নয়; অন্যান্য ব্যয়ের মঞ্জুরি চাওয়া হয়।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "90",
+      "number": "৯০",
+      "group": "5",
+      "title": "নির্দিষ্টকরণ আইন",
+      "summary": "সংযুক্ত তহবিল থেকে অনুমোদিত অর্থ উত্তোলনের আইন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "91",
+      "number": "৯১",
+      "group": "5",
+      "title": "সম্পূরক ও অতিরিক্ত মঞ্জুরি",
+      "summary": "অপর্যাপ্ত বা অতিরিক্ত ব্যয়ের জন্য আর্থিক ব্যবস্থা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "92",
+      "number": "৯২",
+      "group": "5",
+      "title": "অগ্রিম ও অন্যান্য মঞ্জুরি",
+      "summary": "Votes on account, vote of credit, exceptional grant; নির্দিষ্ট পরিস্থিতিতে সাময়িক ব্যয়।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "92A",
+      "number": "৯২ক",
+      "group": "5",
+      "title": "বিলুপ্ত বিধান",
+      "summary": "পূর্ববর্তী নির্দিষ্ট ব্যয় অনুমোদনের বিধান; দ্বাদশ সংশোধনীতে বিলুপ্ত।",
+      "status": "omitted",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "93",
+      "number": "৯৩",
+      "group": "5",
+      "title": "অধ্যাদেশ",
+      "summary": "সংসদ বিলুপ্ত বা অধিবেশনে না থাকলে জরুরি প্রয়োজনে রাষ্ট্রপতির অধ্যাদেশ; সংসদের পরবর্তী অধিবেশনে উপস্থাপন ও সময়সীমা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "94",
+      "number": "৯৪",
+      "group": "6",
+      "title": "সুপ্রিম কোর্ট প্রতিষ্ঠা",
+      "summary": "আপিল বিভাগ ও হাইকোর্ট বিভাগ; বিচারিক দায়িত্ব পালনে স্বাধীনতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "95",
+      "number": "৯৫",
+      "group": "6",
+      "title": "বিচারক নিয়োগ",
+      "summary": "প্রধান বিচারপতি রাষ্ট্রপতি নিয়োগ করেন; অন্যান্য বিচারক প্রধান বিচারপতির সঙ্গে পরামর্শক্রমে; যোগ্যতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "96",
+      "number": "৯৬",
+      "group": "6",
+      "title": "বিচারকদের মেয়াদ ও অপসারণ",
+      "summary": "অবসরের বয়স ৬৭; ষোড়শ সংশোধনী অসাংবিধানিক, ২০২৪ রিভিউয়ের পর সুপ্রিম জুডিশিয়াল কাউন্সিল ব্যবস্থা পুনর্বহাল।",
+      "status": "judgment",
+      "source": "official",
+      "sources": [
+        "source-6"
+      ]
+    },
+    {
+      "id": "97",
+      "number": "৯৭",
+      "group": "6",
+      "title": "অস্থায়ী প্রধান বিচারপতি",
+      "summary": "অনুপস্থিতি বা শূন্যতায় আপিল বিভাগের জ্যেষ্ঠতম বিচারক দায়িত্ব পালন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "98",
+      "number": "৯৮",
+      "group": "6",
+      "title": "অতিরিক্ত বিচারক",
+      "summary": "অতিরিক্ত বিচারক নিয়োগের নির্দিষ্ট মেয়াদ ও বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "99",
+      "number": "৯৯",
+      "group": "6",
+      "title": "অবসরপ্রাপ্ত বিচারকদের বিধিনিষেধ",
+      "summary": "অবসরের পর আইন পেশা ও নির্দিষ্ট পদে নিয়োগের বিধিনিষেধ ও ব্যতিক্রম।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "100",
+      "number": "১০০",
+      "group": "6",
+      "title": "সুপ্রিম কোর্টের আসন",
+      "summary": "রাজধানীতে স্থায়ী আসন; অষ্টম সংশোধনীর স্থায়ী বেঞ্চ বিধান ১৯৮৯-এর রায়ে অসাংবিধানিক।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "101",
+      "number": "১০১",
+      "group": "6",
+      "title": "হাইকোর্টের এখতিয়ার",
+      "summary": "সংবিধান বা অন্য আইনে প্রদত্ত মূল ও আপিল এখতিয়ার।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "102",
+      "number": "১০২",
+      "group": "6",
+      "title": "রিট",
+      "summary": "মৌলিক অধিকার বলবৎ; আইনবহির্ভূত কার্য রোধ ও কর্তব্য পালনের নির্দেশ, বেআইনি কার্য ঘোষণা, আটক ও পদাধিকার যাচাই।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "103",
+      "number": "১০৩",
+      "group": "6",
+      "title": "আপিল বিভাগের এখতিয়ার",
+      "summary": "হাইকোর্টের রায় থেকে আপিল; নির্দিষ্ট ক্ষেত্রে অধিকার হিসেবে, অন্য ক্ষেত্রে অনুমতি সাপেক্ষে।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "104",
+      "number": "১০৪",
+      "group": "6",
+      "title": "সম্পূর্ণ ন্যায়বিচার",
+      "summary": "মামলায় সম্পূর্ণ ন্যায়বিচারের জন্য প্রয়োজনীয় আদেশ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "105",
+      "number": "১০৫",
+      "group": "6",
+      "title": "রিভিউ",
+      "summary": "আপিল বিভাগের নিজ রায়/আদেশ পর্যালোচনা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "106",
+      "number": "১০৬",
+      "group": "6",
+      "title": "পরামর্শমূলক এখতিয়ার",
+      "summary": "গুরুত্বপূর্ণ আইনি প্রশ্নে রাষ্ট্রপতি আপিল বিভাগের মতামত চাইতে পারেন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "107",
+      "number": "১০৭",
+      "group": "6",
+      "title": "বিধি প্রণয়ন",
+      "summary": "সুপ্রিম কোর্ট ও অধস্তন আদালতের কার্যপ্রণালি বিধি।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "108",
+      "number": "১০৮",
+      "group": "6",
+      "title": "কোর্ট অব রেকর্ড",
+      "summary": "আদালত অবমাননাসহ কোর্ট অব রেকর্ডের ক্ষমতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "109",
+      "number": "১০৯",
+      "group": "6",
+      "title": "অধস্তন আদালত তত্ত্বাবধান",
+      "summary": "হাইকোর্ট বিভাগের তত্ত্বাবধান ও নিয়ন্ত্রণ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "110",
+      "number": "১১০",
+      "group": "6",
+      "title": "মামলা স্থানান্তর",
+      "summary": "গুরুত্বপূর্ণ সাংবিধানিক বা আইনগত প্রশ্নে অধস্তন আদালত থেকে মামলা প্রত্যাহার ও নিষ্পত্তি।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "111",
+      "number": "১১১",
+      "group": "6",
+      "title": "ঘোষিত আইনের বাধ্যবাধকতা",
+      "summary": "আপিল বিভাগের ঘোষিত আইন হাইকোর্টে এবং উভয় বিভাগের ঘোষিত আইন অধস্তন আদালতে বাধ্যতামূলক।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "112",
+      "number": "১১২",
+      "group": "6",
+      "title": "সুপ্রিম কোর্টকে সহায়তা",
+      "summary": "নির্বাহী ও বিচারিক কর্তৃপক্ষের সহায়তার বাধ্যবাধকতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "113",
+      "number": "১১৩",
+      "group": "6",
+      "title": "সুপ্রিম কোর্টের কর্মচারী",
+      "summary": "কর্মচারী নিয়োগ ও চাকরির শর্ত।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "114",
+      "number": "১১৪",
+      "group": "6",
+      "title": "অধস্তন আদালত",
+      "summary": "আইন দ্বারা প্রতিষ্ঠা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "115",
+      "number": "১১৫",
+      "group": "6",
+      "title": "বিচার বিভাগীয় নিয়োগ",
+      "summary": "বিচারিক কর্মবিভাগে ও বিচারিক ক্ষমতাসম্পন্ন ম্যাজিস্ট্রেট নিয়োগের বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "116",
+      "number": "১১৬",
+      "group": "6",
+      "title": "নিয়ন্ত্রণ ও শৃঙ্খলা",
+      "summary": "রাষ্ট্রপতির নিয়ন্ত্রণ, সুপ্রিম কোর্টের সঙ্গে পরামর্শ; ২০২৫ হাইকোর্টের রায় ২০২৬-এ স্থগিত বলে প্রতিবেদন।",
+      "status": "verify",
+      "source": "official",
+      "sources": [
+        "source-8"
+      ]
+    },
+    {
+      "id": "116A",
+      "number": "১১৬ক",
+      "group": "6",
+      "title": "বিচারিক স্বাধীনতা",
+      "summary": "বিচারিক কাজে বিচারিক কর্মবিভাগের সদস্য ও ম্যাজিস্ট্রেট স্বাধীন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "117",
+      "number": "১১৭",
+      "group": "6",
+      "title": "প্রশাসনিক ট্রাইব্যুনাল",
+      "summary": "সরকারি চাকরিসহ নির্দিষ্ট বিষয়ে আইন করে ট্রাইব্যুনাল।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "118",
+      "number": "১১৮",
+      "group": "7",
+      "title": "নির্বাচন কমিশন প্রতিষ্ঠা",
+      "summary": "প্রধান নির্বাচন কমিশনার ও সর্বোচ্চ চার নির্বাচন কমিশনার; রাষ্ট্রপতির নিয়োগ; পাঁচ বছর মেয়াদ; স্বাধীনতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "119",
+      "number": "১১৯",
+      "group": "7",
+      "title": "নির্বাচন কমিশনের দায়িত্ব",
+      "summary": "রাষ্ট্রপতি ও সংসদ নির্বাচন, সীমানা নির্ধারণ, ভোটার তালিকা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "120",
+      "number": "১২০",
+      "group": "7",
+      "title": "কমিশনের কর্মচারী",
+      "summary": "কমিশনের অনুরোধে রাষ্ট্রপতি প্রয়োজনীয় কর্মচারী প্রদান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "121",
+      "number": "১২১",
+      "group": "7",
+      "title": "অভিন্ন ভোটার তালিকা",
+      "summary": "প্রতি নির্বাচনী এলাকায় একটিমাত্র ভোটার তালিকা; ধর্ম-বর্ণভিত্তিক বিভাজন নয়।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "122",
+      "number": "১২২",
+      "group": "7",
+      "title": "ভোটার হওয়ার যোগ্যতা",
+      "summary": "বাংলাদেশি নাগরিক, অন্তত ১৮ বছর, নির্ধারিত বাসস্থান ও অন্যান্য আইনগত শর্ত।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "123",
+      "number": "১২৩",
+      "group": "7",
+      "title": "নির্বাচনের সময়",
+      "summary": "রাষ্ট্রপতি ও সংসদের নিয়মিত/শূন্যপদের নির্বাচন; বিভিন্ন ক্ষেত্রে ৯০ দিনের সময়সীমা; বর্তমান পাঠ ও পুনর্বহাল ব্যবস্থার সঙ্গে মিলিয়ে পড়ুন।",
+      "status": "verify",
+      "source": "official",
+      "sources": [
+        "source-4"
+      ]
+    },
+    {
+      "id": "124",
+      "number": "১২৪",
+      "group": "7",
+      "title": "নির্বাচন-সংক্রান্ত আইন",
+      "summary": "নির্বাচনী বিষয়, ভোটার তালিকা, সীমানা ও নির্বাচন পরিচালনা নিয়ে সংসদের আইন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "125",
+      "number": "১২৫",
+      "group": "7",
+      "title": "নির্বাচনী আইনের বৈধতা",
+      "summary": "নির্বাচনী বিরোধ নির্দিষ্ট নির্বাচনী আবেদনপদ্ধতিতে; নির্ধারিত বিচারিক সীমা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "126",
+      "number": "১২৬",
+      "group": "7",
+      "title": "নির্বাচন কমিশনকে সহায়তা",
+      "summary": "সকল নির্বাহী কর্তৃপক্ষের সহায়তার বাধ্যবাধকতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "127",
+      "number": "১২৭",
+      "group": "8",
+      "title": "মহাহিসাব নিরীক্ষক নিয়োগ",
+      "summary": "রাষ্ট্রপতির নিয়োগ; চাকরির বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "128",
+      "number": "১২৮",
+      "group": "8",
+      "title": "নিরীক্ষকের কার্যাবলি",
+      "summary": "সরকারি হিসাব, আদালত ও সরকারি কর্তৃপক্ষের হিসাব নিরীক্ষা ও প্রতিবেদন; স্বাধীনতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "129",
+      "number": "১২৯",
+      "group": "8",
+      "title": "নিরীক্ষকের মেয়াদ",
+      "summary": "পাঁচ বছর অথবা ৬৫ বছর বয়স, যেটি আগে; অপসারণে সাংবিধানিক সুরক্ষা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "130",
+      "number": "১৩০",
+      "group": "8",
+      "title": "অস্থায়ী মহাহিসাব নিরীক্ষক",
+      "summary": "পদ শূন্য বা অসামর্থ্যে অস্থায়ী নিয়োগ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "131",
+      "number": "১৩১",
+      "group": "8",
+      "title": "হিসাবের আকার ও পদ্ধতি",
+      "summary": "রাষ্ট্রপতির অনুমোদনক্রমে মহাহিসাব নিরীক্ষকের নির্ধারিত পদ্ধতি।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "132",
+      "number": "১৩২",
+      "group": "8",
+      "title": "নিরীক্ষা প্রতিবেদন",
+      "summary": "রাষ্ট্রপতির কাছে দাখিল; তিনি সংসদে উপস্থাপনের ব্যবস্থা করেন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "133",
+      "number": "১৩৩",
+      "group": "9",
+      "title": "নিয়োগ ও চাকরির শর্ত",
+      "summary": "আইন/বিধি দ্বারা নিয়োগ ও চাকরির শর্ত নির্ধারণ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "134",
+      "number": "১৩৪",
+      "group": "9",
+      "title": "পদের মেয়াদ",
+      "summary": "সংবিধান সাপেক্ষে রাষ্ট্রপতির সন্তুষ্টিকাল।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "135",
+      "number": "১৩৫",
+      "group": "9",
+      "title": "বরখাস্ত ও অপসারণ",
+      "summary": "নিয়োগকারী কর্তৃপক্ষের অধস্তনের মাধ্যমে অপসারণ নয়; আত্মপক্ষ সমর্থন ও নির্ধারিত ব্যতিক্রম।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "136",
+      "number": "১৩৬",
+      "group": "9",
+      "title": "কর্মবিভাগ পুনর্গঠন",
+      "summary": "আইন দ্বারা সৃষ্টি, একত্রীকরণ ও পুনর্গঠন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "137",
+      "number": "১৩৭",
+      "group": "9",
+      "title": "কর্ম কমিশন প্রতিষ্ঠা",
+      "summary": "এক বা একাধিক সরকারি কর্ম কমিশন প্রতিষ্ঠা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "138",
+      "number": "১৩৮",
+      "group": "9",
+      "title": "কর্ম কমিশনের সদস্য নিয়োগ",
+      "summary": "রাষ্ট্রপতির নিয়োগ; অন্তত অর্ধেক সদস্যের নির্ধারিত সরকারি চাকরির অভিজ্ঞতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "139",
+      "number": "১৩৯",
+      "group": "9",
+      "title": "কর্ম কমিশনের মেয়াদ",
+      "summary": "পাঁচ বছর অথবা ৬৫ বছর বয়স, যেটি আগে; অপসারণের বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "140",
+      "number": "১৪০",
+      "group": "9",
+      "title": "কর্ম কমিশনের কার্যাবলি",
+      "summary": "নিয়োগ পরীক্ষা, নিয়োগপদ্ধতি ও চাকরির অন্যান্য বিষয়ে পরামর্শ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "141",
+      "number": "১৪১",
+      "group": "9",
+      "title": "কর্ম কমিশনের বার্ষিক প্রতিবেদন",
+      "summary": "রাষ্ট্রপতির কাছে প্রতিবেদন; সংসদে উপস্থাপন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "141A",
+      "number": "১৪১ক",
+      "group": "10",
+      "title": "জরুরি অবস্থা ঘোষণা",
+      "summary": "যুদ্ধ, বহিঃআক্রমণ বা অভ্যন্তরীণ গোলযোগে নিরাপত্তা/অর্থনৈতিক জীবন হুমকির মুখে; প্রধানমন্ত্রীর প্রতিস্বাক্ষর এবং সংসদের অনুমোদন-সংক্রান্ত ১২০ দিনের বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "141B",
+      "number": "১৪১খ",
+      "group": "10",
+      "title": "নির্দিষ্ট অধিকার সীমাবদ্ধ",
+      "summary": "৩৬, ৩৭, ৩৮, ৩৯, ৪০, ৪২-এর সাংবিধানিক বাধা জরুরি অবস্থায় বিশেষভাবে শিথিল হতে পারে।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "141C",
+      "number": "১৪১গ",
+      "group": "10",
+      "title": "অধিকার বলবৎ স্থগিত",
+      "summary": "রাষ্ট্রপতির আদেশে নির্দিষ্ট মৌলিক অধিকার বলবৎ করতে আদালতে যাওয়ার অধিকার স্থগিতের বিধান।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "142",
+      "number": "১৪২",
+      "group": "11",
+      "title": "সংবিধান সংশোধন",
+      "summary": "সংযোজন, পরিবর্তন, প্রতিস্থাপন বা রহিতকরণ; বিলে সংশোধনের স্পষ্ট উল্লেখ, মোট সদস্যের অন্তত দুই-তৃতীয়াংশ ভোট, সাধারণ সম্মতি ৭ দিন। গণভোট বিলোপ অসাংবিধানিক ঘোষিত; বিশেষ বিধানের জন্য দ্বাদশ সংশোধনীর পাঠ ও রায় দেখুন।",
+      "status": "judgment",
+      "source": "official",
+      "sources": [
+        "source-3",
+        "source-5",
+        "source-7"
+      ]
+    },
+    {
+      "id": "143",
+      "number": "১৪৩",
+      "group": "12",
+      "title": "প্রজাতন্ত্রের সম্পত্তি",
+      "summary": "ভূমি, খনিজ, সমুদ্রসম্পদ ও অন্যান্য রাষ্ট্রীয় সম্পদ।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "144",
+      "number": "১৪৪",
+      "group": "12",
+      "title": "সম্পত্তি ও ব্যবসা-সংক্রান্ত ক্ষমতা",
+      "summary": "সম্পত্তি অর্জন, ধারণ, হস্তান্তর, ব্যবসা ও চুক্তির নির্বাহী ক্ষমতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "145",
+      "number": "১৪৫",
+      "group": "12",
+      "title": "চুক্তি ও দলিল",
+      "summary": "রাষ্ট্রপতির নামে সম্পাদিত সরকারি চুক্তি ও দলিল।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "145A",
+      "number": "১৪৫ক",
+      "group": "12",
+      "title": "আন্তর্জাতিক চুক্তি",
+      "summary": "রাষ্ট্রপতির কাছে পেশ ও সংসদে উপস্থাপন; জাতীয় নিরাপত্তার ক্ষেত্রে গোপন অধিবেশন।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "146",
+      "number": "১৪৬",
+      "group": "12",
+      "title": "বাংলাদেশের নামে মামলা",
+      "summary": "বাংলাদেশ নামে সরকার মামলা করতে বা তার বিরুদ্ধে মামলা হতে পারে।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "147",
+      "number": "১৪৭",
+      "group": "12",
+      "title": "পদাধিকারীর পারিশ্রমিক",
+      "summary": "নির্দিষ্ট সাংবিধানিক পদগুলোর পারিশ্রমিক ও সুবিধায় সুরক্ষা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "148",
+      "number": "১৪৮",
+      "group": "12",
+      "title": "শপথ",
+      "summary": "তৃতীয় তফসিল অনুযায়ী শপথ বা ঘোষণা; নির্দিষ্ট পদে দায়িত্ব গ্রহণের পূর্বশর্ত।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "149",
+      "number": "১৪৯",
+      "group": "12",
+      "title": "প্রচলিত আইন",
+      "summary": "সংবিধান সাপেক্ষে বিদ্যমান আইনের ধারাবাহিকতা।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "150",
+      "number": "১৫০",
+      "group": "12",
+      "title": "ক্রান্তিকালীন ও অস্থায়ী বিধান",
+      "summary": "চতুর্থ তফসিল; ১৫০(২)-এ ঐতিহাসিক দলিলের পঞ্চম–সপ্তম তফসিল।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "151",
+      "number": "১৫১",
+      "group": "12",
+      "title": "রহিতকরণ",
+      "summary": "নির্দিষ্ট পূর্ববর্তী সাংবিধানিক ব্যবস্থা রহিত।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "152",
+      "number": "১৫২",
+      "group": "12",
+      "title": "ব্যাখ্যা",
+      "summary": "বিভিন্ন সাংবিধানিক শব্দের সংজ্ঞা ও ব্যাখ্যার নিয়ম।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    },
+    {
+      "id": "153",
+      "number": "১৫৩",
+      "group": "12",
+      "title": "প্রবর্তন, উল্লেখ ও প্রামাণ্য পাঠ",
+      "summary": "১৬ ডিসেম্বর ১৯৭২ কার্যকর; বাংলা ও অনুমোদিত ইংরেজি পাঠে বিরোধ হলে বাংলা প্রাধান্য পাবে।",
+      "status": "text",
+      "source": "official",
+      "sources": [
+        "official"
+      ]
+    }
+  ],
+  "atomicFacts": [
+    {
+      "id": "f-1",
+      "article": "7",
+      "locator": "৭(১)",
+      "question": "প্রজাতন্ত্রের সকল ক্ষমতার মালিক কে?",
+      "answer": "জনগণ",
+      "source": "official"
+    },
+    {
+      "id": "f-2",
+      "article": "7",
+      "locator": "৭(২)",
+      "question": "সংবিধানের সঙ্গে অসামঞ্জস্যপূর্ণ আইন কতটুকু বাতিল?",
+      "answer": "অসামঞ্জস্যের পরিমাণে",
+      "source": "official"
+    },
+    {
+      "id": "f-3",
+      "article": "8",
+      "locator": "৮(১)",
+      "question": "রাষ্ট্র পরিচালনার চার মূলনীতি কী?",
+      "answer": "জাতীয়তাবাদ, সমাজতন্ত্র, গণতন্ত্র ও ধর্মনিরপেক্ষতা",
+      "source": "official"
+    },
+    {
+      "id": "f-4",
+      "article": "8",
+      "locator": "৮(২)",
+      "question": "রাষ্ট্র পরিচালনার মূলনীতি কি সরাসরি আদালতে বলবৎযোগ্য?",
+      "answer": "না",
+      "source": "official"
+    },
+    {
+      "id": "f-5",
+      "article": "13",
+      "locator": "১৩",
+      "question": "মালিকানার তিন ধরন কী?",
+      "answer": "রাষ্ট্রীয়, সমবায়ী ও ব্যক্তিগত",
+      "source": "official"
+    },
+    {
+      "id": "f-6",
+      "article": "15",
+      "locator": "১৫(a)",
+      "question": "পাঁচটি মৌলিক প্রয়োজন?",
+      "answer": "অন্ন, বস্ত্র, আশ্রয়, শিক্ষা ও চিকিৎসা",
+      "source": "official"
+    },
+    {
+      "id": "f-7",
+      "article": "19",
+      "locator": "১৯(৩)",
+      "question": "জাতীয় জীবনের সকল ক্ষেত্রে কার অংশগ্রহণ?",
+      "answer": "নারী",
+      "source": "official"
+    },
+    {
+      "id": "f-8",
+      "article": "26",
+      "locator": "২৬(১)-(২)",
+      "question": "মৌলিক অধিকারবিরোধী বিদ্যমান বা নতুন আইনের কী পরিণতি?",
+      "answer": "অসামঞ্জস্যের পরিমাণে বাতিল",
+      "source": "official"
+    },
+    {
+      "id": "f-9",
+      "article": "27",
+      "locator": "২৭",
+      "question": "আইনের সমান আশ্রয় কার অধিকার?",
+      "answer": "সকল নাগরিক",
+      "source": "official"
+    },
+    {
+      "id": "f-10",
+      "article": "28",
+      "locator": "২৮(২)",
+      "question": "রাষ্ট্র ও গণজীবনের সকল ক্ষেত্রে নারীর কী অধিকার?",
+      "answer": "পুরুষের সমান অধিকার",
+      "source": "official"
+    },
+    {
+      "id": "f-11",
+      "article": "28",
+      "locator": "২৮(৪)",
+      "question": "নারী, শিশু ও অনগ্রসর নাগরিকের উন্নয়নে বিশেষ বিধান করা যায়?",
+      "answer": "হ্যাঁ",
+      "source": "official"
+    },
+    {
+      "id": "f-12",
+      "article": "29",
+      "locator": "২৯(১)",
+      "question": "প্রজাতন্ত্রের কর্মে নিয়োগে কী নিশ্চিত?",
+      "answer": "সকল নাগরিকের সমান সুযোগ",
+      "source": "official"
+    },
+    {
+      "id": "f-13",
+      "article": "33",
+      "locator": "৩৩(১)",
+      "question": "গ্রেফতারকৃত ব্যক্তির কী দুই মৌলিক সুরক্ষা?",
+      "answer": "গ্রেফতারের কারণ জানা ও আইনজীবীর পরামর্শ এবং আত্মপক্ষ সমর্থন",
+      "source": "official"
+    },
+    {
+      "id": "f-14",
+      "article": "33",
+      "locator": "৩৩(২)",
+      "question": "গ্রেফতারের পর ম্যাজিস্ট্রেটের সামনে হাজিরের সময়সীমা (যাত্রার সময় বাদ)?",
+      "answer": "২৪ ঘণ্টা",
+      "source": "official"
+    },
+    {
+      "id": "f-15",
+      "article": "35",
+      "locator": "৩৫(১)",
+      "question": "অপরাধের সময় কার্যকর না থাকা আইনে দণ্ড বা তৎকালীন দণ্ডের চেয়ে বেশি দণ্ড?",
+      "answer": "না",
+      "source": "official"
+    },
+    {
+      "id": "f-16",
+      "article": "35",
+      "locator": "৩৫(২)",
+      "question": "একই অপরাধে একাধিকবার বিচার ও দণ্ড?",
+      "answer": "নিষিদ্ধ",
+      "source": "official"
+    },
+    {
+      "id": "f-17",
+      "article": "35",
+      "locator": "৩৫(৩)",
+      "question": "ফৌজদারি অভিযুক্তের বিচার কেমন আদালতে?",
+      "answer": "দ্রুত ও প্রকাশ্য, স্বাধীন ও নিরপেক্ষ আদালতে",
+      "source": "official"
+    },
+    {
+      "id": "f-18",
+      "article": "35",
+      "locator": "৩৫(৪)",
+      "question": "নিজের বিরুদ্ধে সাক্ষ্য দিতে বাধ্য করা যায়?",
+      "answer": "না",
+      "source": "official"
+    },
+    {
+      "id": "f-19",
+      "article": "35",
+      "locator": "৩৫(৫)",
+      "question": "নির্যাতন বা নিষ্ঠুর, অমানবিক বা লাঞ্ছনাকর দণ্ড?",
+      "answer": "নিষিদ্ধ",
+      "source": "official"
+    },
+    {
+      "id": "f-20",
+      "article": "44",
+      "locator": "৪৪(১)",
+      "question": "মৌলিক অধিকার বলবৎ করতে কোন বিভাগের শরণাপন্ন হওয়ার অধিকার?",
+      "answer": "হাইকোর্ট বিভাগ (১০২(১))",
+      "source": "official"
+    },
+    {
+      "id": "f-21",
+      "article": "48",
+      "locator": "৪৮(১)",
+      "question": "রাষ্ট্রপতিকে কে নির্বাচন করেন?",
+      "answer": "সংসদ সদস্য",
+      "source": "official"
+    },
+    {
+      "id": "f-22",
+      "article": "48",
+      "locator": "৪৮(২)",
+      "question": "রাষ্ট্রপতি রাষ্ট্রের কী পদে?",
+      "answer": "রাষ্ট্রপ্রধান",
+      "source": "official"
+    },
+    {
+      "id": "f-23",
+      "article": "48",
+      "locator": "৪৮(৩)",
+      "question": "প্রধানমন্ত্রীর পরামর্শ ছাড়া রাষ্ট্রপতির দুই নিয়োগ?",
+      "answer": "প্রধানমন্ত্রী ও প্রধান বিচারপতি",
+      "source": "official"
+    },
+    {
+      "id": "f-24",
+      "article": "48",
+      "locator": "৪৮(৪)(a)",
+      "question": "রাষ্ট্রপতি নির্বাচনের ন্যূনতম বয়স?",
+      "answer": "৩৫ বছর",
+      "source": "official"
+    },
+    {
+      "id": "f-25",
+      "article": "48",
+      "locator": "৪৮(৫)",
+      "question": "রাষ্ট্রপতিকে অভ্যন্তরীণ ও পররাষ্ট্রনীতির খবর কে জানান?",
+      "answer": "প্রধানমন্ত্রী",
+      "source": "official"
+    },
+    {
+      "id": "f-26",
+      "article": "50",
+      "locator": "৫০(১)",
+      "question": "রাষ্ট্রপতির সাধারণ মেয়াদ?",
+      "answer": "৫ বছর",
+      "source": "official"
+    },
+    {
+      "id": "f-27",
+      "article": "50",
+      "locator": "৫০(২)",
+      "question": "রাষ্ট্রপতির সর্বোচ্চ মেয়াদ সংখ্যা?",
+      "answer": "২ মেয়াদ (পরপর হোক বা না হোক)",
+      "source": "official"
+    },
+    {
+      "id": "f-28",
+      "article": "52",
+      "locator": "৫২(১)",
+      "question": "অভিশংসন প্রস্তাবে মোট সদস্যের কত অংশের স্বাক্ষর?",
+      "answer": "অন্তত ১/৩",
+      "source": "official"
+    },
+    {
+      "id": "f-29",
+      "article": "52",
+      "locator": "৫২",
+      "question": "অভিশংসনের চূড়ান্ত সিদ্ধান্তে মোট সদস্যের কত ভোট লাগে?",
+      "answer": "অন্তত ২/৩",
+      "source": "official"
+    },
+    {
+      "id": "f-30",
+      "article": "55",
+      "locator": "৫৫(১)",
+      "question": "মন্ত্রিসভার প্রধান কে?",
+      "answer": "প্রধানমন্ত্রী",
+      "source": "official"
+    },
+    {
+      "id": "f-31",
+      "article": "55",
+      "locator": "৫৫(২)",
+      "question": "প্রজাতন্ত্রের নির্বাহী ক্ষমতা কার কর্তৃত্বে প্রয়োগ হয়?",
+      "answer": "প্রধানমন্ত্রী",
+      "source": "official"
+    },
+    {
+      "id": "f-32",
+      "article": "55",
+      "locator": "৫৫(৩)",
+      "question": "মন্ত্রিসভা কার কাছে যৌথভাবে দায়ী?",
+      "answer": "জাতীয় সংসদ",
+      "source": "official"
+    },
+    {
+      "id": "f-33",
+      "article": "55",
+      "locator": "৫৫(৪)",
+      "question": "সরকারের নির্বাহী কার্য কার নামে প্রকাশ করা হয়?",
+      "answer": "রাষ্ট্রপতি",
+      "source": "official"
+    },
+    {
+      "id": "f-34",
+      "article": "56",
+      "locator": "৫৬(২)",
+      "question": "মন্ত্রীদের কত অংশ অন্তত সংসদ সদস্য হতে হবে?",
+      "answer": "৯/১০",
+      "source": "official"
+    },
+    {
+      "id": "f-35",
+      "article": "56",
+      "locator": "৫৬(৩)",
+      "question": "প্রধানমন্ত্রী নিয়োগে কার আস্থাভাজন সংসদ সদস্য?",
+      "answer": "সংসদের সংখ্যাগরিষ্ঠ সদস্য",
+      "source": "official"
+    },
+    {
+      "id": "f-36",
+      "article": "63",
+      "locator": "৬৩",
+      "question": "যুদ্ধ ঘোষণা বা অংশগ্রহণের আগে কার সম্মতি?",
+      "answer": "সংসদ",
+      "source": "official"
+    },
+    {
+      "id": "f-37",
+      "article": "65",
+      "locator": "৬৫(২)",
+      "question": "সাধারণ সংসদীয় আসন কত?",
+      "answer": "৩০০",
+      "source": "official"
+    },
+    {
+      "id": "f-38",
+      "article": "65",
+      "locator": "৬৫(৩)",
+      "question": "সংরক্ষিত নারী আসন কত?",
+      "answer": "৫০",
+      "source": "official"
+    },
+    {
+      "id": "f-39",
+      "article": "66",
+      "locator": "৬৬(১)",
+      "question": "সংসদ সদস্য হওয়ার ন্যূনতম বয়স?",
+      "answer": "২৫ বছর",
+      "source": "official"
+    },
+    {
+      "id": "f-40",
+      "article": "67",
+      "locator": "৬৭(১)",
+      "question": "অনুমতি ছাড়া সংসদের কত ধারাবাহিক বৈঠক-দিবস অনুপস্থিতিতে আসন শূন্য?",
+      "answer": "৯০ বৈঠক-দিবস",
+      "source": "official"
+    },
+    {
+      "id": "f-41",
+      "article": "70",
+      "locator": "৭০",
+      "question": "দলীয় মনোনয়নে নির্বাচিত সদস্য দলত্যাগ বা দলের বিপক্ষে ভোট দিলে কী হয়?",
+      "answer": "আসন শূন্য",
+      "source": "official"
+    },
+    {
+      "id": "f-42",
+      "article": "72",
+      "locator": "৭২(১)",
+      "question": "সাধারণভাবে দুই সংসদ অধিবেশনের মধ্যবর্তী সর্বোচ্চ বিরতি?",
+      "answer": "৬০ দিন (সাংবিধানিক ব্যতিক্রম সাপেক্ষে)",
+      "source": "official"
+    },
+    {
+      "id": "f-43",
+      "article": "72",
+      "locator": "৭২(৩)",
+      "question": "সংসদের সাধারণ মেয়াদ?",
+      "answer": "৫ বছর",
+      "source": "official"
+    },
+    {
+      "id": "f-44",
+      "article": "75",
+      "locator": "৭৫(২)",
+      "question": "সংসদের কোরাম?",
+      "answer": "৬০ সদস্য",
+      "source": "official"
+    },
+    {
+      "id": "f-45",
+      "article": "80",
+      "locator": "৮০(৩)",
+      "question": "প্রথম উপস্থাপনে সাধারণ বিলের সম্মতি বা ফেরতের সময়?",
+      "answer": "১৫ দিন",
+      "source": "official"
+    },
+    {
+      "id": "f-46",
+      "article": "80",
+      "locator": "৮০(৪)",
+      "question": "পুনরায় পাস করা বিলে রাষ্ট্রপতির সম্মতির সময়?",
+      "answer": "৭ দিন",
+      "source": "official"
+    },
+    {
+      "id": "f-47",
+      "article": "81",
+      "locator": "৮১",
+      "question": "অর্থবিল কি না তার প্রত্যয়ন কে করেন?",
+      "answer": "স্পিকার",
+      "source": "official"
+    },
+    {
+      "id": "f-48",
+      "article": "83",
+      "locator": "৮৩",
+      "question": "কোন কর্তৃত্ব ছাড়া কর আরোপ বা সংগ্রহ করা যাবে না?",
+      "answer": "সংসদের আইনের কর্তৃত্ব",
+      "source": "official"
+    },
+    {
+      "id": "f-49",
+      "article": "87",
+      "locator": "৮৭(১)",
+      "question": "প্রত্যেক অর্থবছরের সম্ভাব্য আয়-ব্যয়ের বিবৃতি কী?",
+      "answer": "বার্ষিক আর্থিক বিবৃতি",
+      "source": "official"
+    },
+    {
+      "id": "f-50",
+      "article": "89",
+      "locator": "৮৯(১)",
+      "question": "সংযুক্ত তহবিলের দায়যুক্ত ব্যয় কি সংসদ ভোটে দেয়?",
+      "answer": "না; আলোচনা করা যায়",
+      "source": "official"
+    },
+    {
+      "id": "f-51",
+      "article": "94",
+      "locator": "৯৪(১)",
+      "question": "সুপ্রিম কোর্টের দুটি বিভাগ?",
+      "answer": "আপিল বিভাগ ও হাইকোর্ট বিভাগ",
+      "source": "official"
+    },
+    {
+      "id": "f-52",
+      "article": "94",
+      "locator": "৯৪(৪)",
+      "question": "বিচারিক দায়িত্ব পালনে প্রধান বিচারপতি ও বিচারকগণ?",
+      "answer": "স্বাধীন",
+      "source": "official"
+    },
+    {
+      "id": "f-53",
+      "article": "95",
+      "locator": "৯৫(১)",
+      "question": "প্রধান বিচারপতি কে নিয়োগ করেন?",
+      "answer": "রাষ্ট্রপতি",
+      "source": "official"
+    },
+    {
+      "id": "f-54",
+      "article": "96",
+      "locator": "৯৬(১)",
+      "question": "সুপ্রিম কোর্টের বিচারপতির অবসরের বয়স?",
+      "answer": "৬৭ বছর",
+      "source": "official"
+    },
+    {
+      "id": "f-55",
+      "article": "102",
+      "locator": "১০২(১)",
+      "question": "মৌলিক অধিকার বলবৎ করার প্রাসঙ্গিক এখতিয়ার কার?",
+      "answer": "হাইকোর্ট বিভাগ",
+      "source": "official"
+    },
+    {
+      "id": "f-56",
+      "article": "102",
+      "locator": "১০২(২)(b)(i)",
+      "question": "বেআইনি আটকের বৈধতা যাচাইয়ের রিট?",
+      "answer": "Habeas corpus",
+      "source": "official"
+    },
+    {
+      "id": "f-57",
+      "article": "102",
+      "locator": "১০২(২)(b)(ii)",
+      "question": "সরকারি পদে থাকার কর্তৃত্ব যাচাইয়ের রিট?",
+      "answer": "Quo warranto",
+      "source": "official"
+    },
+    {
+      "id": "f-58",
+      "article": "104",
+      "locator": "১০৪",
+      "question": "সম্পূর্ণ ন্যায়বিচারের প্রয়োজনীয় আদেশের ক্ষমতা কার?",
+      "answer": "আপিল বিভাগ",
+      "source": "official"
+    },
+    {
+      "id": "f-59",
+      "article": "105",
+      "locator": "১০৫",
+      "question": "নিজের রায় বা আদেশ পর্যালোচনার ক্ষমতা কোন বিভাগের?",
+      "answer": "আপিল বিভাগ",
+      "source": "official"
+    },
+    {
+      "id": "f-60",
+      "article": "106",
+      "locator": "১০৬",
+      "question": "গুরুত্বপূর্ণ আইনি প্রশ্নে রাষ্ট্রপতি কার মতামত চাইতে পারেন?",
+      "answer": "আপিল বিভাগ",
+      "source": "official"
+    },
+    {
+      "id": "f-61",
+      "article": "111",
+      "locator": "১১১",
+      "question": "আপিল বিভাগের ঘোষিত আইন কাদের জন্য বাধ্যতামূলক?",
+      "answer": "হাইকোর্ট বিভাগ; অধস্তন আদালতের ক্ষেত্রেও বাধ্যতামূলক",
+      "source": "official"
+    },
+    {
+      "id": "f-62",
+      "article": "112",
+      "locator": "১১২",
+      "question": "সুপ্রিম কোর্টকে কারা সহায়তা করবে?",
+      "answer": "নির্বাহী ও বিচারিক কর্তৃপক্ষ",
+      "source": "official"
+    },
+    {
+      "id": "f-63",
+      "article": "118",
+      "locator": "১১৮(১)",
+      "question": "প্রধান নির্বাচন কমিশনার ছাড়া সর্বোচ্চ কয়জন নির্বাচন কমিশনার?",
+      "answer": "৪ জন",
+      "source": "official"
+    },
+    {
+      "id": "f-64",
+      "article": "118",
+      "locator": "১১৮(৩)",
+      "question": "নির্বাচন কমিশনারের সাধারণ মেয়াদ?",
+      "answer": "৫ বছর",
+      "source": "official"
+    },
+    {
+      "id": "f-65",
+      "article": "119",
+      "locator": "১১৯(১)",
+      "question": "রাষ্ট্রপতি ও সংসদ নির্বাচন পরিচালনা করে কে?",
+      "answer": "নির্বাচন কমিশন",
+      "source": "official"
+    },
+    {
+      "id": "f-66",
+      "article": "122",
+      "locator": "১২২(২)",
+      "question": "ভোটার হওয়ার ন্যূনতম বয়স?",
+      "answer": "১৮ বছর",
+      "source": "official"
+    },
+    {
+      "id": "f-67",
+      "article": "126",
+      "locator": "১২৬",
+      "question": "নির্বাচন কমিশনকে সহায়তা করতে কারা বাধ্য?",
+      "answer": "নির্বাহী কর্তৃপক্ষ",
+      "source": "official"
+    },
+    {
+      "id": "f-68",
+      "article": "129",
+      "locator": "১২৯(১)",
+      "question": "CAG মেয়াদ ও বয়সের সীমা?",
+      "answer": "৫ বছর অথবা ৬৫ বছর বয়স, যেটি আগে",
+      "source": "official"
+    },
+    {
+      "id": "f-69",
+      "article": "132",
+      "locator": "১৩২",
+      "question": "CAG প্রতিবেদন সংসদে উপস্থাপনের ব্যবস্থা করেন কে?",
+      "answer": "রাষ্ট্রপতি",
+      "source": "official"
+    },
+    {
+      "id": "f-70",
+      "article": "138",
+      "locator": "১৩৮(১)",
+      "question": "PSC চেয়ারম্যান ও সদস্য নিয়োগ করেন কে?",
+      "answer": "রাষ্ট্রপতি",
+      "source": "official"
+    },
+    {
+      "id": "f-71",
+      "article": "139",
+      "locator": "১৩৯(১)",
+      "question": "PSC সদস্যের মেয়াদ ও বয়সের সীমা?",
+      "answer": "৫ বছর অথবা ৬৫ বছর বয়স, যেটি আগে",
+      "source": "official"
+    },
+    {
+      "id": "f-72",
+      "article": "141",
+      "locator": "১৪১",
+      "question": "PSC বার্ষিক প্রতিবেদন কাকে দেয়?",
+      "answer": "রাষ্ট্রপতি",
+      "source": "official"
+    },
+    {
+      "id": "f-73",
+      "article": "141A",
+      "locator": "১৪১ক",
+      "question": "সংসদের অনুমোদন-সংক্রান্ত জরুরি ঘোষণার মেয়াদ কত?",
+      "answer": "১২০ দিন (শর্ত সাপেক্ষে)",
+      "source": "official"
+    },
+    {
+      "id": "f-74",
+      "article": "141B",
+      "locator": "১৪১খ",
+      "question": "জরুরি অবস্থায় বিশেষভাবে সংশ্লিষ্ট ছয়টি মৌলিক অধিকার?",
+      "answer": "৩৬, ৩৭, ৩৮, ৩৯, ৪০, ৪২",
+      "source": "official"
+    },
+    {
+      "id": "f-75",
+      "article": "142",
+      "locator": "১৪২",
+      "question": "সাধারণ সংশোধনী বিলের ন্যূনতম ভোট?",
+      "answer": "মোট সংসদ সদস্যের ২/৩",
+      "source": "official"
+    },
+    {
+      "id": "f-76",
+      "article": "142",
+      "locator": "১৪২",
+      "question": "৩৫০ সদস্য হলে ২/৩-এর ন্যূনতম পূর্ণসংখ্যা?",
+      "answer": "২৩৪",
+      "source": "official"
+    },
+    {
+      "id": "f-77",
+      "article": "148",
+      "locator": "১৪৮",
+      "question": "শপথ কোন তফসিলে?",
+      "answer": "তৃতীয় তফসিল",
+      "source": "official"
+    },
+    {
+      "id": "f-78",
+      "article": "150",
+      "locator": "১৫০(২)",
+      "question": "৭ মার্চ, ২৬ মার্চ ও ১০ এপ্রিলের দলিল কোন তফসিল?",
+      "answer": "পঞ্চম, ষষ্ঠ ও সপ্তম",
+      "source": "official"
+    },
+    {
+      "id": "f-79",
+      "article": "153",
+      "locator": "১৫৩(১)",
+      "question": "সংবিধান কার্যকর হওয়ার তারিখ?",
+      "answer": "১৬ ডিসেম্বর ১৯৭২",
+      "source": "official"
+    },
+    {
+      "id": "f-80",
+      "article": "153",
+      "locator": "১৫৩(৩)",
+      "question": "বাংলা ও ইংরেজি পাঠে বিরোধ হলে কোনটি প্রাধান্য পাবে?",
+      "answer": "বাংলা পাঠ",
+      "source": "official"
+    }
+  ],
+  "amendments": [
+    {
+      "id": "1",
+      "number": "১",
+      "year": "১৯৭৩",
+      "date": "১৫ জুলাই",
+      "title": "যুদ্ধাপরাধের বিচার",
+      "locator": "৪৭(৩), ৪৭ক",
+      "summary": "আন্তর্জাতিক অপরাধের বিচারের সাংবিধানিক ভিত্তি ও নির্দিষ্ট অধিকারের সীমা।",
+      "mnemonic": "যুদ্ধ"
+    },
+    {
+      "id": "2",
+      "number": "২",
+      "year": "১৯৭৩",
+      "date": "২২ সেপ্টেম্বর",
+      "title": "জরুরি অবস্থা",
+      "locator": "৩৩, ১৪১ক–১৪১গ",
+      "summary": "নিবর্তনমূলক আটক ও নবম-ক ভাগ।",
+      "mnemonic": "জরুরি"
+    },
+    {
+      "id": "3",
+      "number": "৩",
+      "year": "১৯৭৪",
+      "date": "২৮ নভেম্বর",
+      "title": "সীমানা চুক্তি",
+      "locator": "২",
+      "summary": "বাংলাদেশ-ভারত ভূখণ্ড চুক্তি।",
+      "mnemonic": "সীমানা"
+    },
+    {
+      "id": "4",
+      "number": "৪",
+      "year": "১৯৭৫",
+      "date": "২৫ জানুয়ারি",
+      "title": "রাষ্ট্রপতিশাসিত ও একদলীয় ব্যবস্থার বিধান",
+      "locator": "৪৮–৫৮, ঐতিহাসিক ১১৭ক",
+      "summary": "সংসদীয় ব্যবস্থা পরিবর্তন; নির্বাহী ক্ষমতা বৃদ্ধি; দ্বিতীয় তফসিল বিলুপ্ত।",
+      "mnemonic": "শাসন"
+    },
+    {
+      "id": "5",
+      "number": "৫",
+      "year": "১৯৭৯",
+      "date": "৬ এপ্রিল পাস; ৯ এপ্রিল আইন",
+      "title": "প্রথম সামরিক শাসনের বৈধতা",
+      "locator": "চতুর্থ তফসিল, বিধান ১৮",
+      "summary": "১৯৭৫–১৯৭৯-এর সামরিক আদেশ অনুমোদন; ২০০৫ হাইকোর্ট ও ২০১০ আপিল বিভাগে অসাংবিধানিক; নির্দিষ্ট অতীত কাজ মার্জিত।",
+      "mnemonic": "সামরিক"
+    },
+    {
+      "id": "6",
+      "number": "৬",
+      "year": "১৯৮১",
+      "date": "১০ জুলাই (আইন)",
+      "title": "আবদুস সাত্তার",
+      "locator": "৫১, ৬৬",
+      "summary": "ভারপ্রাপ্ত রাষ্ট্রপতির নির্বাচনে অংশগ্রহণের সুযোগ।",
+      "mnemonic": "সাত্তার"
+    },
+    {
+      "id": "7",
+      "number": "৭",
+      "year": "১৯৮৬",
+      "date": "১১ নভেম্বর",
+      "title": "দ্বিতীয় সামরিক শাসনের বৈধতা",
+      "locator": "৯৬, চতুর্থ তফসিল বিধান ১৯",
+      "summary": "১৯৮২–১৯৮৬-এর সামরিক আদেশ অনুমোদন; বিচারকের অবসর ৬২→৬৫; ২০১০/২০১১ রায়ে অসাংবিধানিক।",
+      "mnemonic": "সামরিক"
+    },
+    {
+      "id": "8",
+      "number": "৮",
+      "year": "১৯৮৮",
+      "date": "৭ জুন পাস; ৯ জুন আইন",
+      "title": "রাষ্ট্রধর্ম ও স্থায়ী হাইকোর্ট বেঞ্চ",
+      "locator": "২ক, ১০০",
+      "summary": "রাষ্ট্রধর্ম ইসলাম; ঢাকার বাইরে স্থায়ী বেঞ্চের বিধান ১৯৮৯-তে অসাংবিধানিক, সম্পূর্ণ সংশোধনী নয়।",
+      "mnemonic": "ধর্ম"
+    },
+    {
+      "id": "9",
+      "number": "৯",
+      "year": "১৯৮৯",
+      "date": "১২ জুলাই (আইন)",
+      "title": "উপরাষ্ট্রপতি নির্বাচন",
+      "locator": "পূর্ববর্তী রাষ্ট্রপতি-উপরাষ্ট্রপতি বিধান",
+      "summary": "সরাসরি উপরাষ্ট্রপতি নির্বাচন ও রাষ্ট্রপতির পরপর দুই মেয়াদের সীমা।",
+      "mnemonic": "উপরাষ্ট্রপতি"
+    },
+    {
+      "id": "10",
+      "number": "১০",
+      "year": "১৯৯০",
+      "date": "১২ জুন পাস; ২৩ জুন আইন",
+      "title": "সংরক্ষিত নারী আসন ৩০",
+      "locator": "৬৫(৩)",
+      "summary": "৩০ আসনের ব্যবস্থা আরও ১০ বছর।",
+      "mnemonic": "নারী"
+    },
+    {
+      "id": "11",
+      "number": "১১",
+      "year": "১৯৯১",
+      "date": "৬ আগস্ট (পাস)",
+      "title": "সাহাবুদ্দীন আহমদ",
+      "locator": "চতুর্থ তফসিল",
+      "summary": "ভারপ্রাপ্ত রাষ্ট্রপতির কাজ অনুমোদন ও প্রধান বিচারপতির পদে ফিরে যাওয়ার সুযোগ।",
+      "mnemonic": "সাহাবুদ্দীন"
+    },
+    {
+      "id": "12",
+      "number": "১২",
+      "year": "১৯৯১",
+      "date": "৬ আগস্ট পাস; ১৫ সেপ্টেম্বর গণভোট; ১৮ সেপ্টেম্বর আইন",
+      "title": "সংসদীয় সরকার পুনঃপ্রবর্তন",
+      "locator": "৪৮–৫৮, ১৪২",
+      "summary": "প্রধানমন্ত্রী নির্বাহী ক্ষমতার কেন্দ্র; উপরাষ্ট্রপতি পদ বিলুপ্ত; গণভোটের বিধান পুনর্বিন্যাস।",
+      "mnemonic": "সংসদ"
+    },
+    {
+      "id": "13",
+      "number": "১৩",
+      "year": "১৯৯৬",
+      "date": "২৬ মার্চ পাস; ২৮ মার্চ আইন",
+      "title": "তত্ত্বাবধায়ক সরকার",
+      "locator": "৫৮ক–৫৮ঙ",
+      "summary": "নির্দলীয় তত্ত্বাবধায়ক সরকার। ২০১১-তে অসাংবিধানিক রায়; ২০২৫-এ পূর্বের রায় বাতিল ও বিধান পুনর্বহাল।",
+      "mnemonic": "তত্ত্বাবধায়ক"
+    },
+    {
+      "id": "14",
+      "number": "১৪",
+      "year": "২০০৪",
+      "date": "১৬ মে পাস; ১৭ মে আইন",
+      "title": "নারী আসন ৪৫ ও বিচারপতির বয়স ৬৭",
+      "locator": "৬৫(৩), ৯৬, ১২৯, ১৩৯",
+      "summary": "নারী আসন বৃদ্ধি; বিচারক ৬৫→৬৭; CAG ও PSC বয়সসীমা ৬৫; প্রতিকৃতি বিধান।",
+      "mnemonic": "৪৫"
+    },
+    {
+      "id": "15",
+      "number": "১৫",
+      "year": "২০১১",
+      "date": "৩০ জুন পাস; ৩ জুলাই আইন",
+      "title": "চার মূলনীতি ও তত্ত্বাবধায়ক বিলোপ",
+      "locator": "৭ক, ৭খ, ৮, ১২, ১৮ক, ১৯(৩), ২৩ক, ৫৮ক–৫৮ঙ, ৬৫, ১১৮, ১২৩, ১৪২, ১৫০",
+      "summary": "চার মূলনীতি, নারী আসন ৫০, ৫–৭ তফসিল; গণভোট ও তত্ত্বাবধায়ক বিলোপ। ২০২৪ হাইকোর্ট ও ২০২৬ আপিল বিভাগের সিদ্ধান্তে কয়েকটি বিধান অসাংবিধানিক; পুরো সংশোধনী নয়।",
+      "mnemonic": "মূলনীতি"
+    },
+    {
+      "id": "16",
+      "number": "১৬",
+      "year": "২০১৪",
+      "date": "১৭ সেপ্টেম্বর পাস; ২২ সেপ্টেম্বর আইন",
+      "title": "সংসদের মাধ্যমে বিচারপতি অপসারণ",
+      "locator": "৯৬",
+      "summary": "২০১৬ হাইকোর্ট, ২০১৭ আপিল বিভাগে অসাংবিধানিক; ২০ অক্টোবর ২০২৪ রিভিউতে সুপ্রিম জুডিশিয়াল কাউন্সিল পুনর্বহাল।",
+      "mnemonic": "বিচারপতি"
+    },
+    {
+      "id": "17",
+      "number": "১৭",
+      "year": "২০১৮",
+      "date": "৮ জুলাই (পাস)",
+      "title": "নারী আসনের মেয়াদ ২৫ বছর",
+      "locator": "৬৫(৩)",
+      "summary": "৫০টি সংরক্ষিত আসনের ব্যবস্থার মেয়াদ ২৫ বছর বৃদ্ধি; ব্যক্তির মেয়াদ নয়।",
+      "mnemonic": "২৫"
+    }
+  ],
+  "schedules": [
+    {
+      "id": "1",
+      "number": "১",
+      "locator": "৪৭",
+      "title": "সুরক্ষিত আইন",
+      "summary": "রাষ্ট্রীয় অধিগ্রহণ ও প্রজাস্বত্ব আইন, জাতীয়করণ/পরিত্যক্ত সম্পত্তি-সংক্রান্ত নির্দিষ্ট আইন।"
+    },
+    {
+      "id": "2",
+      "number": "২",
+      "locator": "পূর্ববর্তী ৪৮",
+      "title": "রাষ্ট্রপতি নির্বাচন (বিলুপ্ত)",
+      "summary": "চতুর্থ সংশোধনীতে বিলুপ্ত। সাতটি ক্রমিক তফসিলের মধ্যে বিষয়বস্তু আছে ছয়টিতে।"
+    },
+    {
+      "id": "3",
+      "number": "৩",
+      "locator": "১৪৮",
+      "title": "শপথ ও ঘোষণা",
+      "summary": "রাষ্ট্রপতি, প্রধানমন্ত্রী, মন্ত্রী, স্পিকার, এমপি, বিচারক, নির্বাচন কমিশনার, CAG, PSC ইত্যাদি।"
+    },
+    {
+      "id": "4",
+      "number": "৪",
+      "locator": "১৫০(১)",
+      "title": "ক্রান্তিকালীন ও অস্থায়ী বিধান",
+      "summary": "রাষ্ট্রীয় ও সাংবিধানিক উত্তরণের বিধান।"
+    },
+    {
+      "id": "5",
+      "number": "৫",
+      "locator": "১৫০(২)",
+      "title": "৭ মার্চ ১৯৭১",
+      "summary": "ঐতিহাসিক ভাষণ।"
+    },
+    {
+      "id": "6",
+      "number": "৬",
+      "locator": "১৫০(২)",
+      "title": "২৬ মার্চ ১৯৭১",
+      "summary": "স্বাধীনতার ঘোষণার টেলিগ্রাম।"
+    },
+    {
+      "id": "7",
+      "number": "৭",
+      "locator": "১৫০(২)",
+      "title": "১০ এপ্রিল ১৯৭১",
+      "summary": "স্বাধীনতার ঘোষণাপত্র। শপথ ১৭ এপ্রিল; ঘোষণাপত্রের তারিখ নয়।"
+    }
+  ],
+  "cases": [
+    {
+      "id": "case-1",
+      "name": "Anwar Hossain Chowdhury v. Bangladesh",
+      "date": "১৯৮৯ • 41 DLR (AD) 165",
+      "locator": "৮ম; ১০০, ১৪২",
+      "summary": "মৌলিক কাঠামো তত্ত্ব; স্থায়ী বেঞ্চ বিধান অসাংবিধানিক।"
+    },
+    {
+      "id": "case-2",
+      "name": "Bangladesh Italian Marble Works মামলা",
+      "date": "২০০৫ HC; ২০১০ AD",
+      "locator": "৫ম",
+      "summary": "সামরিক শাসনের বৈধতা দেওয়ার সংশোধনী অসাংবিধানিক।"
+    },
+    {
+      "id": "case-3",
+      "name": "Siddique Ahmed v. Bangladesh",
+      "date": "২০১০ HC; ২০১১ AD",
+      "locator": "৭ম",
+      "summary": "দ্বিতীয় সামরিক শাসনের বৈধতা প্রদান অসাংবিধানিক।"
+    },
+    {
+      "id": "case-4",
+      "name": "Secretary, Ministry of Finance v. Masdar Hossain",
+      "date": "১৯৯৯ • 52 DLR (AD) 82",
+      "locator": "২২, ১১৫–১১৬ক",
+      "summary": "বিচার বিভাগ পৃথকীকরণ; ১২ দফা নির্দেশনা; ১ নভেম্বর ২০০৭ বাস্তবায়ন।"
+    },
+    {
+      "id": "case-5",
+      "name": "Dr. Mohiuddin Farooque v. Bangladesh",
+      "date": "49 DLR (AD) 1",
+      "locator": "১০২",
+      "summary": "জনস্বার্থে মামলা (PIL), সংক্ষুব্ধ ব্যক্তির ধারণার বিস্তৃতি।"
+    },
+    {
+      "id": "case-6",
+      "name": "Abdul Mannan Khan v. Bangladesh",
+      "date": "২০১১; ২০ নভেম্বর ২০২৫",
+      "locator": "১৩তম; ৫৮ক–৫৮ঙ",
+      "summary": "২০১১ রায় ২০২৫-এ বাতিল; ভবিষ্যৎ সংসদ বিলুপ্তির শর্তে পুনর্বহাল।"
+    },
+    {
+      "id": "case-7",
+      "name": "ষোড়শ সংশোধনী মামলা",
+      "date": "২০১৬ HC; ২০১৭ AD; ২০ অক্টোবর ২০২৪",
+      "locator": "৯৬",
+      "summary": "সুপ্রিম জুডিশিয়াল কাউন্সিল পুনর্বহাল।"
+    },
+    {
+      "id": "case-8",
+      "name": "পঞ্চদশ সংশোধনী মামলা",
+      "date": "১৭ ডিসেম্বর ২০২৪; ৯ জুলাই ২০২৬",
+      "locator": "৭ক–৭খ, ৪৪(২), ৫৮ক–৫৮ঙ, ১৪২",
+      "summary": "গণভোট ও তত্ত্বাবধায়ক ব্যবস্থা পুনর্বহাল; ৭ক/৭খ বাতিল। ৪৪(২)-এর সংশোধিত বিধান বিষয়ে পূর্ণ রায়/আদেশ মিলিয়ে দেখুন।"
+    },
+    {
+      "id": "case-9",
+      "name": "অনুচ্ছেদ ১১৬-সংক্রান্ত মামলা",
+      "date": "২ সেপ্টেম্বর ২০২৫; ৯ জুন ২০২৬",
+      "locator": "১১৬",
+      "summary": "হাইকোর্টের রায় স্থগিত বলে প্রতিবেদন; চূড়ান্ত বাতিল ধরে নেওয়া যাবে না।"
+    }
+  ],
+  "connections": [
+    {
+      "id": "graph-1",
+      "title": "সংবিধানের সর্বোচ্চতা ও বিচারিক পর্যালোচনা",
+      "articles": [
+        "7",
+        "26",
+        "44",
+        "102",
+        "111",
+        "142"
+      ],
+      "summary": "সর্বোচ্চ আইন → অসামঞ্জস্যপূর্ণ আইন → অধিকার বলবৎ → রিট → ঘোষিত আইন → সংশোধনের সীমা। অষ্টম সংশোধনী মামলা যুক্ত করো।"
+    },
+    {
+      "id": "graph-2",
+      "title": "সমতা",
+      "articles": [
+        "19",
+        "27",
+        "28",
+        "29"
+      ],
+      "summary": "১৯ রাষ্ট্রীয় মূলনীতি; ২৭–২৯ বলবৎযোগ্য মৌলিক অধিকার।"
+    },
+    {
+      "id": "graph-3",
+      "title": "মৌলিক প্রয়োজন, পরিবেশ ও জীবন",
+      "articles": [
+        "15",
+        "17",
+        "18",
+        "18A",
+        "31",
+        "32"
+      ],
+      "summary": "রাষ্ট্রীয় দায়িত্বের সঙ্গে জীবন ও আইনি সুরক্ষা; PIL মামলার সংযোগ।"
+    },
+    {
+      "id": "graph-4",
+      "title": "ধর্ম",
+      "articles": [
+        "2A",
+        "8",
+        "12",
+        "28",
+        "41"
+      ],
+      "summary": "রাষ্ট্রধর্ম, চার মূলনীতি, ধর্মনিরপেক্ষতা, বৈষম্য ও ধর্মীয় স্বাধীনতা; ৮ম এবং ১৫তম সংশোধনী।"
+    },
+    {
+      "id": "graph-5",
+      "title": "গ্রেফতার ও বিচার",
+      "articles": [
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "102"
+      ],
+      "summary": "আইনি সুরক্ষা → জীবন → আটক → জবরদস্তি শ্রম → বিচার → প্রতিকার।"
+    },
+    {
+      "id": "graph-6",
+      "title": "রাষ্ট্রপতি, প্রধানমন্ত্রী ও সংসদ",
+      "articles": [
+        "48",
+        "55",
+        "56",
+        "57",
+        "58",
+        "65"
+      ],
+      "summary": "রাষ্ট্রপতি, মন্ত্রিসভার নির্বাহী ক্ষমতা ও সংসদের দায়বদ্ধতা। ৪র্থ ↔ ১২তম সংশোধনী।"
+    },
+    {
+      "id": "graph-7",
+      "title": "অপসারণ ও পদ-সুরক্ষা",
+      "articles": [
+        "52",
+        "53",
+        "67",
+        "70",
+        "96",
+        "118",
+        "129",
+        "139",
+        "135"
+      ],
+      "summary": "রাষ্ট্রপতি, এমপি, বিচারক, EC, CAG, PSC, সরকারি কর্মচারী; পদ্ধতি এক নয়।"
+    },
+    {
+      "id": "graph-8",
+      "title": "অর্থ ও নিরীক্ষা",
+      "articles": [
+        "83",
+        "84",
+        "87",
+        "89",
+        "90",
+        "128",
+        "132"
+      ],
+      "summary": "কর → তহবিল → বাজেট → মঞ্জুরি → নির্দিষ্টকরণ → অডিট → প্রতিবেদন।"
+    },
+    {
+      "id": "graph-9",
+      "title": "বিচার বিভাগের স্বাধীনতা",
+      "articles": [
+        "22",
+        "94",
+        "95",
+        "96",
+        "109",
+        "115",
+        "116",
+        "116A"
+      ],
+      "summary": "মাসদার হোসেন, অষ্টম ও ষোড়শ সংশোধনী মামলা এবং ১১৬-এর বর্তমান অবস্থা।"
+    },
+    {
+      "id": "graph-10",
+      "title": "নির্বাচন",
+      "articles": [
+        "65",
+        "66",
+        "72",
+        "118",
+        "119",
+        "122",
+        "123",
+        "126"
+      ],
+      "summary": "সংসদ গঠন → যোগ্যতা → মেয়াদ → কমিশন → দায়িত্ব → ভোটার → সময় → সহায়তা। ৫৮ক–৫৮ঙ-এর সঙ্গেও যুক্ত।"
+    },
+    {
+      "id": "graph-11",
+      "title": "জরুরি অবস্থা",
+      "articles": [
+        "141A",
+        "141B",
+        "141C",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40",
+        "42"
+      ],
+      "summary": "দ্বিতীয় সংশোধনী; ১৪১খ-এর ছয় অধিকার: ৩৬–৪২, শুধু ৪১ বাদ।"
+    },
+    {
+      "id": "graph-12",
+      "title": "চাকরি ও কর্ম কমিশন",
+      "articles": [
+        "29",
+        "133",
+        "135",
+        "137",
+        "138",
+        "140"
+      ],
+      "summary": "সমান সুযোগ → নিয়োগ → পদসুরক্ষা → কমিশন → সদস্য → কাজ।"
+    },
+    {
+      "id": "graph-13",
+      "title": "শপথ",
+      "articles": [
+        "148",
+        "67",
+        "69"
+      ],
+      "summary": "তৃতীয় তফসিল; শপথ না নেওয়ার পরিণতি এবং শপথের আগে সংসদে বসা/ভোট।"
+    },
+    {
+      "id": "graph-14",
+      "title": "চুক্তি, সম্পত্তি, রাষ্ট্রের দায়",
+      "articles": [
+        "143",
+        "144",
+        "145",
+        "145A",
+        "146"
+      ],
+      "summary": "সম্পদ → নির্বাহী ক্ষমতা → চুক্তি → আন্তর্জাতিক চুক্তি → মামলা।"
+    },
+    {
+      "id": "graph-15",
+      "title": "সংশোধন ও ঐতিহাসিক দলিল",
+      "articles": [
+        "142",
+        "148",
+        "150",
+        "153"
+      ],
+      "summary": "সংশোধন, শপথ, তফসিল, সংবিধানের প্রবর্তন ও প্রামাণ্য পাঠ।"
+    }
+  ],
+  "numberFacts": [
+    {
+      "id": "number-1",
+      "value": "১৮ বছর",
+      "topic": "ভোটার হওয়ার ন্যূনতম বয়স",
+      "locator": "১২২"
+    },
+    {
+      "id": "number-2",
+      "value": "২৫ বছর",
+      "topic": "এমপি হওয়ার ন্যূনতম বয়স",
+      "locator": "৬৬"
+    },
+    {
+      "id": "number-3",
+      "value": "৩৫ বছর",
+      "topic": "রাষ্ট্রপতি হওয়ার ন্যূনতম বয়স",
+      "locator": "৪৮"
+    },
+    {
+      "id": "number-4",
+      "value": "৬৫ বছর",
+      "topic": "CAG ও PSC সদস্যের সর্বোচ্চ বয়স (পাঁচ বছর অথবা বয়স, যেটি আগে)",
+      "locator": "১২৯, ১৩৯"
+    },
+    {
+      "id": "number-5",
+      "value": "৬৭ বছর",
+      "topic": "সুপ্রিম কোর্ট বিচারপতির অবসর",
+      "locator": "৯৬"
+    },
+    {
+      "id": "number-6",
+      "value": "৫ বছর",
+      "topic": "রাষ্ট্রপতি, সংসদ, EC, CAG, PSC (পদের নিজস্ব শর্ত প্রযোজ্য)",
+      "locator": "৫০, ৭২, ১১৮, ১২৯, ১৩৯"
+    },
+    {
+      "id": "number-7",
+      "value": "২ মেয়াদ",
+      "topic": "রাষ্ট্রপতি; পরপর হোক বা না হোক",
+      "locator": "৫০"
+    },
+    {
+      "id": "number-8",
+      "value": "৯/১০",
+      "topic": "কমপক্ষে মন্ত্রীদের সংসদ সদস্য হতে হবে",
+      "locator": "৫৬(২)"
+    },
+    {
+      "id": "number-9",
+      "value": "১+সর্বোচ্চ ৪",
+      "topic": "প্রধান নির্বাচন কমিশনার ও অন্যান্য কমিশনার",
+      "locator": "১১৮"
+    },
+    {
+      "id": "number-10",
+      "value": "২৪ ঘণ্টা",
+      "topic": "গ্রেফতারকৃত ব্যক্তিকে ম্যাজিস্ট্রেটের সামনে হাজির (যাত্রার সময় বাদ ও ব্যতিক্রম সাপেক্ষে)",
+      "locator": "৩৩"
+    },
+    {
+      "id": "number-11",
+      "value": "৬ মাস",
+      "topic": "নিবর্তনমূলক আটকে উপদেষ্টা পর্ষদের সুরক্ষা",
+      "locator": "৩৩"
+    },
+    {
+      "id": "number-12",
+      "value": "১৫ দিন",
+      "topic": "সাধারণ বিল প্রথম উপস্থাপনের পর রাষ্ট্রপতির সম্মতি/ফেরত",
+      "locator": "৮০(৩)"
+    },
+    {
+      "id": "number-13",
+      "value": "৭ দিন",
+      "topic": "পুনঃপাস বিল ও সাধারণ সংশোধনী বিলের সম্মতি",
+      "locator": "৮০(৪), ১৪২"
+    },
+    {
+      "id": "number-14",
+      "value": "৬০ দিন",
+      "topic": "সংসদ অধিবেশনের বিরতি (সংবিধানের শর্ত সাপেক্ষে)",
+      "locator": "৭২"
+    },
+    {
+      "id": "number-15",
+      "value": "৯০ দিন",
+      "topic": "নির্বাচন ও আসন শূন্যতার বিভিন্ন বিধান; নির্দিষ্ট কারণ আলাদা পড়ুন",
+      "locator": "৬৭, ১২৩"
+    },
+    {
+      "id": "number-16",
+      "value": "১২০ দিন",
+      "topic": "সংসদের অনুমোদন ছাড়া জরুরি ঘোষণা-সংক্রান্ত সময়সীমা",
+      "locator": "১৪১ক"
+    },
+    {
+      "id": "number-17",
+      "value": "৬০ জন",
+      "topic": "সংসদের কোরাম",
+      "locator": "৭৫"
+    },
+    {
+      "id": "number-18",
+      "value": "৩০০+৫০=৩৫০",
+      "topic": "সাধারণ ও সংরক্ষিত নারী আসন",
+      "locator": "৬৫"
+    },
+    {
+      "id": "number-19",
+      "value": "১/৩ নোটিশ, ২/৩ ভোট",
+      "topic": "রাষ্ট্রপতির অভিশংসন",
+      "locator": "৫২"
+    },
+    {
+      "id": "number-20",
+      "value": "মোট সদস্যের ২/৩",
+      "topic": "সংবিধান সংশোধন; ৩৫০ হলে অন্তত ২৩৪",
+      "locator": "১৪২"
+    },
+    {
+      "id": "number-21",
+      "value": "১৫ দিন",
+      "topic": "তত্ত্বাবধায়ক উপদেষ্টা নিয়োগের সময়; সংসদ বিলুপ্তির পর",
+      "locator": "৫৮গ"
+    },
+    {
+      "id": "number-22",
+      "value": "১২ দফা",
+      "topic": "মাসদার হোসেন মামলা",
+      "locator": "২২ ও বিচার বিভাগের স্বাধীনতা"
+    }
+  ],
+  "confusablePairs": [
+    {
+      "title": "১৫ বনাম ১৭",
+      "difference": "মৌলিক প্রয়োজন বনাম শিক্ষা"
+    },
+    {
+      "title": "১৯ বনাম ২৭",
+      "difference": "রাষ্ট্রীয় সুযোগের সমতা বনাম আইনের দৃষ্টিতে সমতা"
+    },
+    {
+      "title": "২২ বনাম ২৩",
+      "difference": "বিচার বিভাগ পৃথকীকরণ বনাম সংস্কৃতি"
+    },
+    {
+      "title": "৩১ বনাম ৩২",
+      "difference": "আইনের আশ্রয় বনাম জীবন ও ব্যক্তিস্বাধীনতা"
+    },
+    {
+      "title": "৩৮ বনাম ৩৯",
+      "difference": "সংগঠন বনাম চিন্তা-বাকস্বাধীনতা"
+    },
+    {
+      "title": "৪২ বনাম ৪৩",
+      "difference": "সম্পত্তি বনাম গোপনীয়তা"
+    },
+    {
+      "title": "৪৪ বনাম ১০২",
+      "difference": "অধিকার বলবৎ করার অধিকার বনাম রিট এখতিয়ার"
+    },
+    {
+      "title": "৫২ বনাম ৫৩",
+      "difference": "অভিশংসন বনাম অসামর্থ্যজনিত অপসারণ"
+    },
+    {
+      "title": "৬৭ বনাম ৭০",
+      "difference": "আসন শূন্য বনাম দলত্যাগ ও দলের বিপক্ষে ভোট"
+    },
+    {
+      "title": "৭৫ বনাম ৭৬",
+      "difference": "কোরাম বনাম কমিটি"
+    },
+    {
+      "title": "৮০ বনাম ৮১",
+      "difference": "সাধারণ বিল বনাম অর্থবিল"
+    },
+    {
+      "title": "৯৩ বনাম ১৪২",
+      "difference": "অধ্যাদেশ বনাম সংবিধান সংশোধন"
+    },
+    {
+      "title": "৯৫ বনাম ৯৬",
+      "difference": "বিচারক নিয়োগ বনাম মেয়াদ ও অপসারণ"
+    },
+    {
+      "title": "১০৪ বনাম ১০৫",
+      "difference": "সম্পূর্ণ ন্যায়বিচার বনাম রিভিউ"
+    },
+    {
+      "title": "১১৮ বনাম ১১৯",
+      "difference": "নির্বাচন কমিশন প্রতিষ্ঠা বনাম দায়িত্ব"
+    },
+    {
+      "title": "১৩৭ বনাম ১৩৮",
+      "difference": "কর্ম কমিশন প্রতিষ্ঠা বনাম নিয়োগ"
+    },
+    {
+      "title": "১৪৮ বনাম ১৫০",
+      "difference": "শপথ বনাম ক্রান্তিকালীন ও ঐতিহাসিক দলিল"
+    },
+    {
+      "title": "৬ষ্ঠ বনাম ১১তম",
+      "difference": "আবদুস সাত্তার বনাম সাহাবুদ্দীন আহমদ"
+    },
+    {
+      "title": "১৩তম বনাম ১৫তম",
+      "difference": "তত্ত্বাবধায়ক প্রবর্তন বনাম ২০১১-তে বিলোপ; এখন পুনর্বহাল"
+    },
+    {
+      "title": "১৭তম",
+      "difference": "আসনসংখ্যা বাড়েনি; ব্যবস্থার মেয়াদ বেড়েছে"
+    }
+  ],
+  "timeline": [
+    {
+      "id": "event-1",
+      "date": "১০ এপ্রিল ১৯৭১",
+      "event": "স্বাধীনতার ঘোষণাপত্র; ২৬ মার্চ থেকে কার্যকর বলে ঘোষণা।",
+      "order": 0
+    },
+    {
+      "id": "event-2",
+      "date": "১৭ এপ্রিল ১৯৭১",
+      "event": "মুজিবনগর সরকারের শপথ।",
+      "order": 1
+    },
+    {
+      "id": "event-3",
+      "date": "১০ এপ্রিল ১৯৭২",
+      "event": "গণপরিষদের প্রথম অধিবেশন।",
+      "order": 2
+    },
+    {
+      "id": "event-4",
+      "date": "১৯৭২",
+      "event": "৩৪ সদস্যের সংবিধান প্রণয়ন কমিটি; সভাপতি ড. কামাল হোসেন।",
+      "order": 3
+    },
+    {
+      "id": "event-5",
+      "date": "৪ নভেম্বর ১৯৭২",
+      "event": "সংবিধান গৃহীত।",
+      "order": 4
+    },
+    {
+      "id": "event-6",
+      "date": "১৬ ডিসেম্বর ১৯৭২",
+      "event": "সংবিধান কার্যকর।",
+      "order": 5
+    },
+    {
+      "id": "event-7",
+      "date": "১৯৮৯",
+      "event": "মৌলিক কাঠামো তত্ত্ব।",
+      "order": 6
+    },
+    {
+      "id": "event-8",
+      "date": "১৯৯১",
+      "event": "দ্বাদশ সংশোধনী; সংসদীয় সরকার।",
+      "order": 7
+    },
+    {
+      "id": "event-9",
+      "date": "১৯৯৯ / ১ নভেম্বর ২০০৭",
+      "event": "মাসদার হোসেন রায় / বিচার বিভাগ পৃথকীকরণ বাস্তবায়ন।",
+      "order": 8
+    },
+    {
+      "id": "event-10",
+      "date": "২০ অক্টোবর ২০২৪",
+      "event": "ষোড়শ সংশোধনীর রিভিউ; সুপ্রিম জুডিশিয়াল কাউন্সিল।",
+      "order": 9
+    },
+    {
+      "id": "event-11",
+      "date": "১৭ ডিসেম্বর ২০২৪",
+      "event": "পঞ্চদশ সংশোধনীর কয়েকটি বিধান অসাংবিধানিক ঘোষণা।",
+      "order": 10
+    },
+    {
+      "id": "event-12",
+      "date": "২০ নভেম্বর ২০২৫",
+      "event": "ত্রয়োদশ সংশোধনীর বৈধতা পুনঃপ্রতিষ্ঠা; পূর্বের রায় বাতিল।",
+      "order": 11
+    },
+    {
+      "id": "event-13",
+      "date": "১২ মার্চ ২০২৬",
+      "event": "ত্রয়োদশ সংশোধনীর পূর্ণাঙ্গ রায় সুপ্রিম কোর্টের ওয়েবসাইটে আপলোড; পরবর্তী সংসদ বিলুপ্তির বিধান অনুসারে প্রযোজ্য।",
+      "order": 12
+    },
+    {
+      "id": "event-14",
+      "date": "৯ জুন ২০২৬",
+      "event": "অনুচ্ছেদ ১১৬-সংক্রান্ত হাইকোর্টের রায় স্থগিত বলে সংবাদ প্রতিবেদন।",
+      "order": 13
+    },
+    {
+      "id": "event-15",
+      "date": "৯ জুলাই ২০২৬",
+      "event": "পঞ্চদশ সংশোধনী-সংক্রান্ত হাইকোর্টের সিদ্ধান্ত আপিল বিভাগ বহাল রাখেন।",
+      "order": 14
+    },
+    {
+      "id": "event-16",
+      "date": "২ জানুয়ারি ২০২৭",
+      "event": "অষ্টাদশ সংশোধনী এখনও প্রস্তাবিত বলে সংবাদ; আইনি প্রণয়ন ও গণভোটের ফল আলাদা বিষয়।",
+      "order": 15
+    }
+  ],
+  "modelQuestions": [
+    {
+      "id": "model-1",
+      "question": "সংশোধনের অনুচ্ছেদ?",
+      "options": [
+        "১৪০",
+        "১৪১",
+        "১৪২",
+        "১৪৩"
+      ],
+      "answerIndex": 2,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-2",
+      "question": "সংশোধনী বিলের ভোট?",
+      "options": [
+        "উপস্থিত সদস্যের অর্ধেক",
+        "মোট সদস্যের অন্তত ২/৩",
+        "উপস্থিত সদস্যের ২/৩",
+        "৩/৪"
+      ],
+      "answerIndex": 1,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-3",
+      "question": "৩৫০ সদস্যের ২/৩-এর ন্যূনতম পূর্ণসংখ্যা?",
+      "options": [
+        "২৩৩",
+        "২৩৪",
+        "২৩০",
+        "২৫০"
+      ],
+      "answerIndex": 1,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-4",
+      "question": "সাধারণ নিয়মে সংশোধনী বিলে সম্মতি?",
+      "options": [
+        "৩ দিন",
+        "৭ দিন",
+        "১৫ দিন",
+        "৩০ দিন"
+      ],
+      "answerIndex": 1,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-5",
+      "question": "যুদ্ধাপরাধের বিচার কোন সংশোধনী?",
+      "options": [
+        "১ম",
+        "২য়",
+        "৪র্থ",
+        "৮ম"
+      ],
+      "answerIndex": 0,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-6",
+      "question": "জরুরি বিধান কোন সংশোধনী?",
+      "options": [
+        "১ম",
+        "২য়",
+        "৩য়",
+        "৪র্থ"
+      ],
+      "answerIndex": 1,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-7",
+      "question": "সীমানা চুক্তি?",
+      "options": [
+        "২য়",
+        "৩য়",
+        "৫ম",
+        "৬ষ্ঠ"
+      ],
+      "answerIndex": 1,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-8",
+      "question": "রাষ্ট্রপতিশাসিত সরকার?",
+      "options": [
+        "২য়",
+        "৪র্থ",
+        "৬ষ্ঠ",
+        "১২তম"
+      ],
+      "answerIndex": 1,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-9",
+      "question": "প্রথম সামরিক শাসনের বৈধতা?",
+      "options": [
+        "৩য়",
+        "৪র্থ",
+        "৫ম",
+        "৭ম"
+      ],
+      "answerIndex": 2,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-10",
+      "question": "আবদুস সাত্তার?",
+      "options": [
+        "৫ম",
+        "৬ষ্ঠ",
+        "১১তম",
+        "১২তম"
+      ],
+      "answerIndex": 1,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-11",
+      "question": "রাষ্ট্রধর্ম ইসলাম?",
+      "options": [
+        "৫ম",
+        "৭ম",
+        "৮ম",
+        "৯ম"
+      ],
+      "answerIndex": 2,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-12",
+      "question": "উপরাষ্ট্রপতি সরাসরি নির্বাচন?",
+      "options": [
+        "৮ম",
+        "৯ম",
+        "১০ম",
+        "১১তম"
+      ],
+      "answerIndex": 1,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-13",
+      "question": "সাহাবুদ্দীন আহমদ?",
+      "options": [
+        "৬ষ্ঠ",
+        "১০ম",
+        "১১তম",
+        "১২তম"
+      ],
+      "answerIndex": 2,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-14",
+      "question": "সংসদীয় সরকার পুনঃপ্রবর্তন?",
+      "options": [
+        "৪র্থ",
+        "৮ম",
+        "১১তম",
+        "১২তম"
+      ],
+      "answerIndex": 3,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-15",
+      "question": "তত্ত্বাবধায়ক প্রবর্তন?",
+      "options": [
+        "১২তম",
+        "১৩তম",
+        "১৪তম",
+        "১৫তম"
+      ],
+      "answerIndex": 1,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-16",
+      "question": "বিচারপতির অবসরের বয়স ৬৭?",
+      "options": [
+        "১০ম",
+        "১২তম",
+        "১৪তম",
+        "১৬তম"
+      ],
+      "answerIndex": 2,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-17",
+      "question": "শেষ তিন তফসিল সংযোজন?",
+      "options": [
+        "১৩তম",
+        "১৪তম",
+        "১৫তম",
+        "১৭তম"
+      ],
+      "answerIndex": 2,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-18",
+      "question": "ষোড়শ সংশোধনীর অনুচ্ছেদ?",
+      "options": [
+        "৯৫",
+        "৯৬",
+        "১০২",
+        "১১৬"
+      ],
+      "answerIndex": 1,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-19",
+      "question": "সপ্তদশে ব্যবস্থার মেয়াদ?",
+      "options": [
+        "১০ বছর",
+        "১৫ বছর",
+        "২০ বছর",
+        "২৫ বছর"
+      ],
+      "answerIndex": 3,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-20",
+      "question": "শপথ কোন তফসিল?",
+      "options": [
+        "১ম",
+        "২য়",
+        "৩য়",
+        "৪র্থ"
+      ],
+      "answerIndex": 2,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-21",
+      "question": "ক্রান্তিকালীন বিধান?",
+      "options": [
+        "২য়",
+        "৩য়",
+        "৪র্থ",
+        "৫ম"
+      ],
+      "answerIndex": 2,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-22",
+      "question": "১০ এপ্রিলের ঘোষণাপত্র?",
+      "options": [
+        "৪র্থ",
+        "৫ম",
+        "৬ষ্ঠ",
+        "৭ম"
+      ],
+      "answerIndex": 3,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-23",
+      "question": "মৌলিক কাঠামো?",
+      "options": [
+        "মাসদার",
+        "আনোয়ার হোসেন",
+        "সিদ্দিক",
+        "ফারুক"
+      ],
+      "answerIndex": 1,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-24",
+      "question": "মাসদার হোসেন নির্দেশনা?",
+      "options": [
+        "৮",
+        "১০",
+        "১২",
+        "১৫"
+      ],
+      "answerIndex": 2,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-25",
+      "question": "মহিউদ্দিন ফারুক মামলা?",
+      "options": [
+        "PIL",
+        "সামরিক শাসন",
+        "অভিশংসন",
+        "অর্থবিল"
+      ],
+      "answerIndex": 0,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-26",
+      "question": "কোরাম কত?",
+      "options": [
+        "৫০",
+        "৬০",
+        "৯০",
+        "১০০"
+      ],
+      "answerIndex": 1,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-27",
+      "question": "রাষ্ট্রপতির ন্যূনতম বয়স?",
+      "options": [
+        "১৮",
+        "২৫",
+        "৩৫",
+        "৪০"
+      ],
+      "answerIndex": 2,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-28",
+      "question": "রিট এখতিয়ার?",
+      "options": [
+        "৪৪",
+        "১০১",
+        "১০২",
+        "১০৬"
+      ],
+      "answerIndex": 2,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-29",
+      "question": "১৪১খ-তে ৩৬–৪২-এর মধ্যে কোনটি বাদ?",
+      "options": [
+        "৩৭",
+        "৩৯",
+        "৪১",
+        "৪২"
+      ],
+      "answerIndex": 2,
+      "origin": "authored-model"
+    },
+    {
+      "id": "model-30",
+      "question": "৯ জুলাই ২০২৬-এর সিদ্ধান্ত?",
+      "options": [
+        "পঞ্চম সংশোধনী",
+        "পঞ্চদশ সংশোধনী",
+        "ষোড়শ সংশোধনী",
+        "অষ্টম সংশোধনী"
+      ],
+      "answerIndex": 1,
+      "origin": "authored-model"
+    }
+  ],
+  "sources": [
+    {
+      "id": "source-0",
+      "title": "আইন মন্ত্রণালয়: সংবিধানের সূচি",
+      "url": "https://bdlaws.minlaw.gov.bd/act-367.html"
+    },
+    {
+      "id": "official",
+      "title": "আইন মন্ত্রণালয়: সংবিধানের পূর্ণ ইংরেজি পাঠ",
+      "url": "https://bdlaws.minlaw.gov.bd/act-details-367.html"
+    },
+    {
+      "id": "source-2",
+      "title": "সংশোধনী আইনগুলোর সরকারি Appendix",
+      "url": "https://bdlaws.minlaw.gov.bd/upload/act/2020-10-14-17-10-42-Appendix.pdf"
+    },
+    {
+      "id": "source-3",
+      "title": "অনুচ্ছেদ ১৪২: মুদ্রিত পাঠ",
+      "url": "https://bdlaws.minlaw.gov.bd/act-print-367/section-print-24706.html"
+    },
+    {
+      "id": "source-4",
+      "title": "সুপ্রিম কোর্ট: ত্রয়োদশ সংশোধনী রায়, CA 112/2025",
+      "url": "https://supremecourt.gov.bd/resources/documents/3360840_CA_112of2025_13_ammendment.pdf"
+    },
+    {
+      "id": "source-5",
+      "title": "সুপ্রিম কোর্ট: পঞ্চদশ সংশোধনী রায়, WP 9935/2024 ও 12431/2024",
+      "url": "https://www.supremecourt.gov.bd/resources/documents/2990353_WPNo9935and12431of2024.pdf"
+    },
+    {
+      "id": "source-6",
+      "title": "BSS: সুপ্রিম জুডিশিয়াল কাউন্সিল, ২০ অক্টোবর ২০২৪",
+      "url": "https://www.bssnews.net/news-flash/217401"
+    },
+    {
+      "id": "source-7",
+      "title": "BSS: পঞ্চদশ সংশোধনীর আপিল ৯ জুলাই ২০২৬",
+      "url": "https://www.bssnews.net/law-and-court/403889"
+    },
+    {
+      "id": "source-8",
+      "title": "Dhaka Tribune: অনুচ্ছেদ ১১৬-সংক্রান্ত স্থগিতাদেশ",
+      "url": "https://www.dhakatribune.com/bangladesh/court/412119/appellate-division-stays-hc-verdict-on-separate/"
+    },
+    {
+      "id": "source-9",
+      "title": "The Daily Star: ২ জানুয়ারি ২০২৭ সংস্কার পরিস্থিতি",
+      "url": "https://www.thedailystar.net/news/bangladesh/news/reform-rift-shows-no-sign-easing-4375541"
+    },
+    {
+      "id": "source-10",
+      "title": "Daily Sun: প্রস্তাবিত অষ্টাদশ সংশোধনী, ২ জানুয়ারি ২০২৭",
+      "url": "https://www.daily-sun.com/index.php/bangladesh/917808"
+    },
+    {
+      "id": "source-11",
+      "title": "Banglapedia: Constitutional Amendments",
+      "url": "https://en.banglapedia.org/index.php/Constitutional_Amendments"
+    }
+  ],
+  "legalNotes": [
+    {
+      "title": "অনুচ্ছেদ ১৪২: গণভোট ও সংশোধন",
+      "text": "সাধারণ সংশোধনীতে মোট সদস্যের অন্তত দুই-তৃতীয়াংশ ভোট। ২০১১-তে গণভোট বিলোপের বিধান আদালতে অসাংবিধানিক ঘোষিত; বিশেষ গণভোটে প্রস্তাবনা, ৮, ৪৮, ৫৬ ও ১৪২-এর বিষয়টি দ্বাদশ সংশোধনী-পরবর্তী পাঠ ও রায় থেকে মিলিয়ে নিন।",
+      "sources": [
+        "source-3",
+        "source-5",
+        "source-7"
+      ]
+    },
+    {
+      "title": "তত্ত্বাবধায়ক সরকার",
+      "text": "২০ নভেম্বর ২০২৫-এর রায়ে পূর্ববর্তী ২০১১ রায় বাতিল; অধ্যায় II-ক পুনর্বহাল। ১২ মার্চ ২০২৬ আপলোড করা রায় অনুযায়ী কার্যকর হওয়া সংসদ বিলুপ্তির নির্দিষ্ট শর্তসাপেক্ষ; ১৩তম সংসদের পরবর্তী নির্বাচন।",
+      "sources": [
+        "source-4"
+      ]
+    },
+    {
+      "title": "পঞ্চদশ সংশোধনী",
+      "text": "সম্পূর্ণ পঞ্চদশ সংশোধনী বাতিল নয়। ৭ক/৭খ ও তত্ত্বাবধায়ক এবং গণভোট বিলোপের বিধান নিয়ে ১৭ ডিসেম্বর ২০২৪ ও ৯ জুলাই ২০২৬-এর রায় গুরুত্বপূর্ণ। ৪৪(২) বিষয়ে পূর্ণ আদেশ যাচাই করুন। মৌলিক কাঠামো তত্ত্ব ৭খ থেকে আলাদা।",
+      "sources": [
+        "source-5",
+        "source-7"
+      ]
+    },
+    {
+      "title": "ষোড়শ সংশোধনী",
+      "text": "২০ অক্টোবর ২০২৪-এর রিভিউ নিষ্পত্তিতে সুপ্রিম জুডিশিয়াল কাউন্সিল ব্যবস্থা পুনর্বহাল।",
+      "sources": [
+        "source-6"
+      ]
+    },
+    {
+      "title": "অনুচ্ছেদ ১১৬ ও অষ্টাদশ সংশোধনী",
+      "text": "১১৬ নিয়ে হাইকোর্টের রায় স্থগিত বলে ৯ জুন ২০২৬-এর প্রতিবেদন। ২ জানুয়ারি ২০২৭ পর্যন্ত অষ্টাদশ সংশোধনী প্রস্তাবিত বলে প্রতিবেদনে উল্লেখ; আইনের গেজেট পুনরায় যাচাই করুন।",
+      "sources": [
+        "source-8",
+        "source-9",
+        "source-10"
+      ]
+    }
+  ],
+  "routine": [
+    {
+      "day": "Day 0",
+      "task": "সম্পূর্ণ মানচিত্র ও keyword"
+    },
+    {
+      "day": "Day 1",
+      "task": "বই বন্ধ করে অনুচ্ছেদ লেখা"
+    },
+    {
+      "day": "Day 3",
+      "task": "সংযোগ ও সংশোধনী"
+    },
+    {
+      "day": "Day 7",
+      "task": "মিশ্র MCQ ও ভুলের খাতা"
+    },
+    {
+      "day": "Day 14",
+      "task": "মামলা, সংশোধনী ও তারিখ"
+    },
+    {
+      "day": "Day 21",
+      "task": "পূর্ণাঙ্গ মডেল টেস্ট"
+    },
+    {
+      "day": "Day 30",
+      "task": "চূড়ান্ত Active Recall"
+    }
+  ]
+}
