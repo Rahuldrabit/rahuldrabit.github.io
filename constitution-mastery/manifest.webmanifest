@@ -1,0 +1,11 @@
+{
+  "name": "সংবিধান | Constitution Mastery",
+  "short_name": "সংবিধান",
+  "lang": "bn",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f2",
+  "theme_color": "#164b39",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any"}]
+}
